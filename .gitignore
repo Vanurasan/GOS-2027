@@ -1,0 +1,46 @@
+# Внешние источники, исходные книги и сторонние хранилища
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+/unpacked/
+/work/
+/tmp/
+/sources/raw/
+
+# Локальные настройки, временные и исполняемые файлы
+.obsidian/
+.trash/
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+*.exe
+*.dll
+*.msi
+*.bat
+*.cmd
+node_modules/
+
+# Локальные ключи и учётные данные
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets/

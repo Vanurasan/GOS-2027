@@ -1,0 +1,48 @@
+{
+  "id": null,
+  "state": "шаблон",
+  "question_id": null,
+  "subtopic_id": null,
+  "additional_topic_id": null,
+  "knowledge_element": "",
+  "difficulty": null,
+  "format": null,
+  "learner_view": {
+    "prompt": "",
+    "selection_rule": "",
+    "options": [],
+    "unknown_option": {
+      "id": "UNKNOWN",
+      "text": "Не знаю",
+      "exclusive": true
+    },
+    "confidence_choices": [
+      "Уверен",
+      "Не уверен"
+    ]
+  },
+  "teacher_key": {
+    "correct_option_ids": [],
+    "model_answer": "",
+    "rationale": "",
+    "incorrect_options": [
+      {
+        "option_id": null,
+        "explanation": ""
+      }
+    ],
+    "rubric": [],
+    "sources": [
+      {
+        "source_id": null,
+        "locator": "",
+        "verified_on": null
+      }
+    ]
+  },
+  "review": {
+    "reviewer": null,
+    "date": null,
+    "decision": null
+  }
+}
