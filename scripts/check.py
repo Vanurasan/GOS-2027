@@ -73,6 +73,47 @@ def check_originals(folder, files, program):
     print(f"Оригиналы: {len(containers)}. Состав и хеши записей ZIP совпадают. Сверены {len(pdf.pages)} страниц PDF.")
 
 
+def check_research(data, questions, files):
+    sources = unique(data["sources/EXTERNAL_SOURCES.json"]["sources"], "id")
+    claims = unique(data["research/EVIDENCE.json"]["claims"], "id")
+    checkpoint = data["research/master-research-01/CHECKPOINT.json"]
+    answers = unique(checkpoint["questions"], "question_id")
+    require(sources.keys().isdisjoint(files), "Пересечение внешних и архивных ID")
+    require(answers.keys() <= questions.keys(), "Неизвестная карточка исследования")
+    require(answers.keys() == {e["question_id"] for e in claims.values()}, "Тезисы карточек")
+    require(checkpoint["next"] in questions.keys() - answers.keys()
+            if checkpoint["next"] else answers.keys() == questions.keys(), "Очередь исследования")
+    for sid, source in sources.items():
+        ids = source["subtopic_ids"]
+        require(ids and sorted({a.split("-")[0] for a in ids}) == source["question_ids"], sid)
+        require(source["url"].startswith(("https://", "http://")) and source["locators"], sid)
+    for qid, entry in answers.items():
+        atoms = {a["id"] for a in questions[qid]["subtopics"]}
+        card = (ROOT / questions[qid]["path"]).read_text(encoding="utf8")
+        ids = [eid for eid, e in claims.items() if e["question_id"] == qid]
+        require(sorted(ids) == entry["claim_ids"] == re.findall(r"^### (E\d+-\d+)$", card, re.M), qid)
+        covered, partial = set(), set()
+        for eid in ids:
+            e = claims[eid]
+            require(eid.startswith(f"E{qid[1:]}-") and f"](#{eid.lower()})" in card, eid)
+            require(e["claim"] in card and e["subtopic_ids"] and e["sources"], eid)
+            require(e["status"] in {"AUTHOR_CHECKED", "PARTIAL"}, eid)
+            covered.update(e["subtopic_ids"])
+            if e["status"] == "PARTIAL":
+                partial.update(e["subtopic_ids"])
+            for ref in e["sources"]:
+                sid = ref["source_id"]
+                require(sid in files or sid in sources, f"{eid} · {sid}")
+                if sid in sources:
+                    require(ref["locator"] in sources[sid]["locators"], f"{eid} · {sid}")
+                    require(set(e["subtopic_ids"]) <= set(sources[sid]["subtopic_ids"]), eid)
+        require(covered == atoms and sorted(partial) == entry["partial_subtopics"], qid)
+        require(sorted(atoms - partial) == entry["complete_subtopics"], qid)
+        expected = "PARTIAL" if partial else "READY_FOR_INDEPENDENT_REVIEW"
+        require(entry["status"] == expected and f"**{expected}**" in card, qid)
+    print(f"Исследование: {len(answers)} карточек, {len(claims)} тезисов, {len(sources)} внешних источников.")
+
+
 def check(folder=None):
     paths = [p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.relative_to(ROOT).parts]
     data = {p.relative_to(ROOT).as_posix(): json.loads(p.read_text(encoding="utf8"))
@@ -158,6 +199,7 @@ def check(folder=None):
     for c in concepts.values():
         require(set(c["question_ids"]) <= questions.keys(), c["id"])
 
+    check_research(data, questions, files)
     link_count = 0
     for p in paths:
         require(p.suffix.lower() not in {".zip", ".rar", ".7z", ".pdf", ".ppt", ".docx", ".exe", ".dll"}, str(p))
