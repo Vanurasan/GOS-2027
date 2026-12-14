@@ -1,5 +1,13 @@
 # Состояние базы
 
+## 14 декабря 2026 года · GOS-2027-CORRECTIONS-01
+
+`READY_FOR_OWNER_REVIEW` · [Отчёт и текущий объём](../research/corrections-01/REPORT.md) · [Решения по V001–V014](../research/corrections-01/FINDING_DISPOSITION.json)
+
+По итогам [ограниченного рецензирования](../research/verification-01/REPORT.md) внесены 10 исправлений и реализованы 3 рекомендации. Они ожидают независимой проверки. V003 отложено владельцем. Q009 остаётся черновиком с частичной опорой Q009-T01, E009-03 сохраняет `PARTIAL`.
+
+Объём после исправлений — 192 202 слова. Ниже сохранены показатели прежних этапов. Следующая задача после рассмотрения правок владельцем — ACADEMIC-ALIGNMENT-01.
+
 ## Состояние на 13 декабря 2026 года
 
 - GOS-2027-MASTER-RESEARCH-01 — `READY_FOR_INDEPENDENT_REVIEW_WITH_KNOWN_LIMITATIONS`
