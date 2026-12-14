@@ -1,0 +1,642 @@
+{
+  "T0001": {
+    "file": "S01.json",
+    "position": 1,
+    "question_id": "Q001",
+    "subtopic_id": "Q001-T02",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0002": {
+    "file": "S01.json",
+    "position": 6,
+    "question_id": "Q002",
+    "subtopic_id": "Q002-T05",
+    "format": "открытый вопрос",
+    "difficulty": "прикладная"
+  },
+  "T0003": {
+    "file": "S05.json",
+    "position": 6,
+    "question_id": "Q003",
+    "subtopic_id": "Q003-T07",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0004": {
+    "file": "S01.json",
+    "position": 11,
+    "question_id": "Q004",
+    "subtopic_id": "Q004-T01",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0005": {
+    "file": "S02.json",
+    "position": 8,
+    "question_id": "Q005",
+    "subtopic_id": "Q005-T04",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0006": {
+    "file": "S02.json",
+    "position": 5,
+    "question_id": "Q006",
+    "subtopic_id": "Q006-T03",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0007": {
+    "file": "S03.json",
+    "position": 11,
+    "question_id": "Q007",
+    "subtopic_id": "Q007-T01",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0008": {
+    "file": "S02.json",
+    "position": 1,
+    "question_id": "Q008",
+    "subtopic_id": "Q008-T02",
+    "format": "открытый вопрос",
+    "difficulty": "прикладная"
+  },
+  "T0009": {
+    "file": "S02.json",
+    "position": 13,
+    "question_id": "Q009",
+    "subtopic_id": "Q009-T03",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0010": {
+    "file": "S03.json",
+    "position": 8,
+    "question_id": "Q010",
+    "subtopic_id": "Q010-T05",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0011": {
+    "file": "S02.json",
+    "position": 11,
+    "question_id": "Q011",
+    "subtopic_id": "Q011-T01",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0012": {
+    "file": "S03.json",
+    "position": 2,
+    "question_id": "Q012",
+    "subtopic_id": "Q012-T01",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0013": {
+    "file": "S04.json",
+    "position": 5,
+    "question_id": "Q013",
+    "subtopic_id": "Q013-T01",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0014": {
+    "file": "S05.json",
+    "position": 2,
+    "question_id": "Q014",
+    "subtopic_id": "Q014-T02",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0015": {
+    "file": "S01.json",
+    "position": 14,
+    "question_id": "Q015",
+    "subtopic_id": "Q015-T05",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0016": {
+    "file": "S03.json",
+    "position": 15,
+    "question_id": "Q016",
+    "subtopic_id": "Q016-T04",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0017": {
+    "file": "S04.json",
+    "position": 16,
+    "question_id": "Q017",
+    "subtopic_id": "Q017-T08",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0018": {
+    "file": "S03.json",
+    "position": 5,
+    "question_id": "Q018",
+    "subtopic_id": "Q018-T05",
+    "format": "открытый вопрос",
+    "difficulty": "углублённая"
+  },
+  "T0019": {
+    "file": "S04.json",
+    "position": 8,
+    "question_id": "Q019",
+    "subtopic_id": "Q019-T01",
+    "format": "множественный выбор",
+    "difficulty": "базовая"
+  },
+  "T0020": {
+    "file": "S04.json",
+    "position": 11,
+    "question_id": "Q020",
+    "subtopic_id": "Q020-T03",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0021": {
+    "file": "S01.json",
+    "position": 16,
+    "question_id": "Q021",
+    "subtopic_id": "Q021-T02",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0022": {
+    "file": "S01.json",
+    "position": 3,
+    "question_id": "Q022",
+    "subtopic_id": "Q022-T02",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0023": {
+    "file": "S05.json",
+    "position": 5,
+    "question_id": "Q023",
+    "subtopic_id": "Q023-T04",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0024": {
+    "file": "S02.json",
+    "position": 4,
+    "question_id": "Q024",
+    "subtopic_id": "Q024-T01",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0025": {
+    "file": "S03.json",
+    "position": 4,
+    "question_id": "Q025",
+    "subtopic_id": "Q025-T01",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0026": {
+    "file": "S01.json",
+    "position": 13,
+    "question_id": "Q026",
+    "subtopic_id": "Q026-T05",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0027": {
+    "file": "S04.json",
+    "position": 13,
+    "question_id": "Q027",
+    "subtopic_id": "Q027-T01",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0028": {
+    "file": "S01.json",
+    "position": 8,
+    "question_id": "Q028",
+    "subtopic_id": "Q028-T03",
+    "format": "расчётная задача",
+    "difficulty": "прикладная"
+  },
+  "T0029": {
+    "file": "S04.json",
+    "position": 3,
+    "question_id": "Q029",
+    "subtopic_id": "Q029-T06",
+    "format": "открытый вопрос",
+    "difficulty": "базовая"
+  },
+  "T0030": {
+    "file": "S04.json",
+    "position": 9,
+    "question_id": "Q030",
+    "subtopic_id": "Q030-T02",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0031": {
+    "file": "S02.json",
+    "position": 9,
+    "question_id": "Q031",
+    "subtopic_id": "Q031-T03",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0032": {
+    "file": "S02.json",
+    "position": 7,
+    "question_id": "Q032",
+    "subtopic_id": "Q032-T03",
+    "format": "расчётная задача",
+    "difficulty": "прикладная"
+  },
+  "T0033": {
+    "file": "S02.json",
+    "position": 2,
+    "question_id": "Q033",
+    "subtopic_id": "Q033-T03",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0034": {
+    "file": "S03.json",
+    "position": 9,
+    "question_id": "Q034",
+    "subtopic_id": "Q034-T01",
+    "format": "одиночный выбор",
+    "difficulty": "углублённая"
+  },
+  "T0035": {
+    "file": "S01.json",
+    "position": 7,
+    "question_id": "Q035",
+    "subtopic_id": "Q035-T09",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0036": {
+    "file": "S04.json",
+    "position": 7,
+    "question_id": "Q036",
+    "subtopic_id": "Q036-T03",
+    "format": "расчётная задача",
+    "difficulty": "прикладная"
+  },
+  "T0037": {
+    "file": "S03.json",
+    "position": 1,
+    "question_id": "Q037",
+    "subtopic_id": "Q037-T02",
+    "format": "открытый вопрос",
+    "difficulty": "углублённая"
+  },
+  "T0038": {
+    "file": "S02.json",
+    "position": 15,
+    "question_id": "Q038",
+    "subtopic_id": "Q038-T04",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0039": {
+    "file": "S02.json",
+    "position": 12,
+    "question_id": "Q039",
+    "subtopic_id": "Q039-T03",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0040": {
+    "file": "S01.json",
+    "position": 2,
+    "question_id": "Q040",
+    "subtopic_id": "Q040-T03",
+    "format": "открытый вопрос",
+    "difficulty": "прикладная"
+  },
+  "T0041": {
+    "file": "S03.json",
+    "position": 14,
+    "question_id": "Q041",
+    "subtopic_id": "Q041-T03",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0042": {
+    "file": "S05.json",
+    "position": 8,
+    "question_id": "Q042",
+    "subtopic_id": "Q042-T01",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0043": {
+    "file": "S01.json",
+    "position": 12,
+    "question_id": "Q043",
+    "subtopic_id": "Q043-T01",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0044": {
+    "file": "S03.json",
+    "position": 6,
+    "question_id": "Q044",
+    "subtopic_id": "Q044-T01",
+    "format": "множественный выбор",
+    "difficulty": "базовая"
+  },
+  "T0045": {
+    "file": "S04.json",
+    "position": 15,
+    "question_id": "Q045",
+    "subtopic_id": "Q045-T01",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0046": {
+    "file": "S04.json",
+    "position": 4,
+    "question_id": "Q046",
+    "subtopic_id": "Q046-T01",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0047": {
+    "file": "S05.json",
+    "position": 4,
+    "question_id": "Q047",
+    "subtopic_id": "Q047-T04",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0048": {
+    "file": "S05.json",
+    "position": 14,
+    "question_id": "Q048",
+    "subtopic_id": "Q048-T04",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0049": {
+    "file": "S01.json",
+    "position": 4,
+    "question_id": "Q049",
+    "subtopic_id": "Q049-T04",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0050": {
+    "file": "S01.json",
+    "position": 9,
+    "question_id": "Q050",
+    "subtopic_id": "Q050-T06",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0051": {
+    "file": "S03.json",
+    "position": 3,
+    "question_id": "Q051",
+    "subtopic_id": "Q051-T02",
+    "format": "расчётная задача",
+    "difficulty": "прикладная"
+  },
+  "T0052": {
+    "file": "S02.json",
+    "position": 6,
+    "question_id": "Q052",
+    "subtopic_id": "Q052-T01",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0053": {
+    "file": "S05.json",
+    "position": 1,
+    "question_id": "Q053",
+    "subtopic_id": "Q053-T03",
+    "format": "открытый вопрос",
+    "difficulty": "углублённая"
+  },
+  "T0054": {
+    "file": "S05.json",
+    "position": 13,
+    "question_id": "Q054",
+    "subtopic_id": "Q054-T05",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0055": {
+    "file": "S02.json",
+    "position": 14,
+    "question_id": "Q055",
+    "subtopic_id": "Q055-T01",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0056": {
+    "file": "S01.json",
+    "position": 15,
+    "question_id": "Q056",
+    "subtopic_id": "Q056-T02",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0057": {
+    "file": "S03.json",
+    "position": 10,
+    "question_id": "Q057",
+    "subtopic_id": "Q057-T02",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0058": {
+    "file": "S05.json",
+    "position": 10,
+    "question_id": "Q058",
+    "subtopic_id": "Q058-T03",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0059": {
+    "file": "S04.json",
+    "position": 1,
+    "question_id": "Q059",
+    "subtopic_id": "Q059-T08",
+    "format": "открытый вопрос",
+    "difficulty": "углублённая"
+  },
+  "T0060": {
+    "file": "S01.json",
+    "position": 5,
+    "question_id": "Q060",
+    "subtopic_id": "Q060-T01",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0061": {
+    "file": "S01.json",
+    "position": 10,
+    "question_id": "Q061",
+    "subtopic_id": "Q061-T03",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0062": {
+    "file": "S02.json",
+    "position": 10,
+    "question_id": "Q062",
+    "subtopic_id": "Q062-T02",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0063": {
+    "file": "S05.json",
+    "position": 7,
+    "question_id": "Q063",
+    "subtopic_id": "Q063-T02",
+    "format": "расчётная задача",
+    "difficulty": "прикладная"
+  },
+  "T0064": {
+    "file": "S03.json",
+    "position": 7,
+    "question_id": "Q064",
+    "subtopic_id": "Q064-T05",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0065": {
+    "file": "S04.json",
+    "position": 6,
+    "question_id": "Q065",
+    "subtopic_id": "Q065-T05",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0066": {
+    "file": "S05.json",
+    "position": 3,
+    "question_id": "Q066",
+    "subtopic_id": "Q066-T03",
+    "format": "открытый вопрос",
+    "difficulty": "углублённая"
+  },
+  "T0067": {
+    "file": "S05.json",
+    "position": 12,
+    "question_id": "Q067",
+    "subtopic_id": "Q067-T01",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0068": {
+    "file": "S04.json",
+    "position": 2,
+    "question_id": "Q001",
+    "subtopic_id": "Q001-T01",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0069": {
+    "file": "S05.json",
+    "position": 9,
+    "question_id": "Q003",
+    "subtopic_id": "Q003-T01",
+    "format": "множественный выбор",
+    "difficulty": "базовая"
+  },
+  "T0070": {
+    "file": "S02.json",
+    "position": 16,
+    "question_id": "Q016",
+    "subtopic_id": "Q016-T03",
+    "format": "одиночный выбор",
+    "difficulty": "базовая"
+  },
+  "T0071": {
+    "file": "S04.json",
+    "position": 14,
+    "question_id": "Q021",
+    "subtopic_id": "Q021-T04",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0072": {
+    "file": "S03.json",
+    "position": 16,
+    "question_id": "Q027",
+    "subtopic_id": "Q027-T02",
+    "format": "одиночный выбор",
+    "difficulty": "углублённая"
+  },
+  "T0073": {
+    "file": "S03.json",
+    "position": 12,
+    "question_id": "Q028",
+    "subtopic_id": "Q028-T01",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0074": {
+    "file": "S05.json",
+    "position": 16,
+    "question_id": "Q035",
+    "subtopic_id": "Q035-T05",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0075": {
+    "file": "S05.json",
+    "position": 11,
+    "question_id": "Q040",
+    "subtopic_id": "Q040-T04",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0076": {
+    "file": "S04.json",
+    "position": 12,
+    "question_id": "Q043",
+    "subtopic_id": "Q043-T02",
+    "format": "множественный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0077": {
+    "file": "S05.json",
+    "position": 15,
+    "question_id": "Q058",
+    "subtopic_id": "Q058-T01",
+    "format": "одиночный выбор",
+    "difficulty": "прикладная"
+  },
+  "T0078": {
+    "file": "S04.json",
+    "position": 10,
+    "question_id": "Q059",
+    "subtopic_id": "Q059-T02",
+    "format": "множественный выбор",
+    "difficulty": "базовая"
+  },
+  "T0079": {
+    "file": "S02.json",
+    "position": 3,
+    "question_id": "Q060",
+    "subtopic_id": "Q060-T15",
+    "format": "открытый вопрос",
+    "difficulty": "прикладная"
+  },
+  "T0080": {
+    "file": "S03.json",
+    "position": 13,
+    "question_id": "Q063",
+    "subtopic_id": "Q063-T06",
+    "format": "множественный выбор",
+    "difficulty": "базовая"
+  }
+}

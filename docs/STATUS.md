@@ -1,5 +1,11 @@
 # Состояние базы
 
+## 14 декабря 2026 года · GOS-2027-PRACTICE-01-P01
+
+`READY_FOR_INDEPENDENT_REVIEW` · [Серии диагностики](../quizzes/diagnostic/README.md) · [Отчёт](../research/practice-01-p01/REPORT.md) · [Передача](../research/practice-01-p01/HANDOFF.md)
+
+Подготовлены 80 заданий по 67 вопросам. В выборку включены 80 из 382 обязательных подтем. Остальные 302 перечислены в [матрице](../quizzes/diagnostic/COVERAGE.md). Q009 остаётся черновиком, выбран только Q009-T03. Авторский контроль завершён, независимого заключения по заданиям пока нет. Занятия не проводились, личный прогресс не менялся.
+
 ## 14 декабря 2026 года · GOS-2027-LEARNING-OPTIMIZATION-01
 
 `READY_FOR_OWNER_REVIEW` · [Начать подготовку](../learning/INDEX.md) · [Отчёт](../research/learning-optimization-01/REPORT.md) · [Передача владельцу](../research/learning-optimization-01/HANDOFF.md)
