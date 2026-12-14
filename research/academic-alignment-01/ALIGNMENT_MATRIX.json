@@ -1,0 +1,1683 @@
+{
+  "task": "GOS-2027-ACADEMIC-ALIGNMENT-01",
+  "date": "2026-12-14",
+  "base_commit": "a1fa4e0393ca842102d90a3cfde2829eb389df52",
+  "source_index": "ACADEMIC_SOURCES.json",
+  "card_locator": "Номера строк с единицы в файле card на базовом коммите. Диапазоны включают обе границы. У билетов указан основной участок сопоставления.",
+  "source_locator": "ACnn:Bначало-конец, счёт блоков описан в ACADEMIC_SOURCES.json. Диапазоны обозначают адресные фрагменты, включая промежуточные пустые блоки.",
+  "depth": {
+    "PRIORITY": "Исходный приоритет, проверялся academic_reason. При отсутствии материала зафиксирован предел сопоставления.",
+    "TARGETED": "Дополнительная адресная сверка",
+    "SCREEN": "Первичное сопоставление"
+  },
+  "coverage": {
+    "DIRECT": "Есть прямой разбор вопроса либо одной из его частей",
+    "CONTEXT": "Есть частный пример или связь без достаточного разбора основной формулировки",
+    "NO_MATERIAL": "Содержательного соответствия не найдено"
+  },
+  "classification_note": "Категории вопросов перечисляют основные различия. Локальные отличия билетов учтены в kzi_tickets. MATCH ограничен сопоставленными фрагментами. Указатели AA ведут к DISCREPANCIES.md.",
+  "questions": [
+    {
+      "question_id": "Q001",
+      "title": "Информация как предмет защиты",
+      "card": "questions/01-information-security/Q001.md",
+      "depth": "PRIORITY",
+      "academic_reason": "CR04, место неотказуемости в принятой на кафедре системе свойств.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B119-147",
+        "AC02:B4-14",
+        "AC03:B88",
+        "AC04:B679-684"
+      ],
+      "classification": [
+        "UNIVERSITY_EMPHASIS"
+      ],
+      "discrepancies": [
+        "AA005"
+      ],
+      "kzi_tickets": [
+        "K09"
+      ],
+      "comparison": "Свойства согласуются. AC03 перечисляет неотказуемость среди дополнительных свойств, AC04 выделяет отдельно. Для CR04 нет основания подчинять её доступности. КЗИ добавляет экономический взгляд на ценность."
+    },
+    {
+      "question_id": "Q002",
+      "title": "Угрозы, уязвимости и риск",
+      "card": "questions/01-information-security/Q002.md",
+      "depth": "TARGETED",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B159-180",
+        "AC03:B551-568",
+        "AC03:B322-327",
+        "AC03:B618-621"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Таксономия факторов и перечень угроз документу дополняют разные оси Q002. Повтор вопроса о носителе дал несовместимые ответы."
+    },
+    {
+      "question_id": "Q003",
+      "title": "Управление доступом",
+      "card": "questions/01-information-security/Q003.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Основание классификации задач управления доступом.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B57-61",
+        "AC03:B2268-2285",
+        "AC04:B997"
+      ],
+      "classification": [
+        "CLASSIFICATION"
+      ],
+      "discrepancies": [
+        "AA013"
+      ],
+      "kzi_tickets": [],
+      "comparison": "В КЗИ есть минимум и разделение полномочий. В AC03 классифицируют способы защиты носителя, AC04 иллюстрирует RBAC должностью. Список задач по моменту решения в Q003 этими перечнями не заменяется."
+    },
+    {
+      "question_id": "Q004",
+      "title": "Модели контроля целостности",
+      "card": "questions/01-information-security/Q004.md",
+      "depth": "PRIORITY",
+      "academic_reason": "«Китайская стена» под заголовком о целостности.",
+      "coverage": "NO_MATERIAL",
+      "sources": [],
+      "classification": [
+        "NO_MATERIAL"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Нет разборов Биба, Кларка — Вилсона или Брюера — Нэша. Одного принципа разделения полномочий недостаточно для вывода о месте «китайской стены»."
+    },
+    {
+      "question_id": "Q005",
+      "title": "Государственная система защиты информации",
+      "card": "questions/01-information-security/Q005.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Узкое и широкое понимание государственной системы.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1598-1618"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [
+        "AA014"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Дан обзор органов и ролей в широком смысле. Специальное значение системы противодействия техническим разведкам не раскрыто. Не сужать ответ до перечня регуляторов."
+    },
+    {
+      "question_id": "Q006",
+      "title": "Ответственность за правонарушения",
+      "card": "questions/01-information-security/Q006.md",
+      "depth": "SCREEN",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC03:B1574-1597"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Старый минимум статей пригоден для ориентации. Для признаков составов и примера КоАП использовать исправленный Q006."
+    },
+    {
+      "question_id": "Q007",
+      "title": "Нормативные документы и Доктрина ИБ",
+      "card": "questions/01-information-security/Q007.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B269",
+        "AC01:B336",
+        "AC03:B1401-1420",
+        "AC03:B1434-1457"
+      ],
+      "classification": [
+        "MATCH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Иерархия документов применима как план. КЗИ продолжает её локальными актами организации. Проверять статус каждого уровня отдельно."
+    },
+    {
+      "question_id": "Q008",
+      "title": "Государственная тайна",
+      "card": "questions/01-information-security/Q008.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC02:B53-56",
+        "AC03:B1530-1555",
+        "AC04:B804-808"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Есть степени секретности и основания ограничения. Не смешивать гриф, допуск и срок рассекречивания."
+    },
+    {
+      "question_id": "Q009",
+      "title": "Хранение сведений и контроль защиты гостайны",
+      "card": "questions/01-information-security/Q009.md",
+      "depth": "SCREEN",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC03:B1541-1547",
+        "AC03:B1598-1618"
+      ],
+      "classification": [
+        "ACADEMIC_OUTDATED"
+      ],
+      "discrepancies": [
+        "AA015"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Есть материал о допуске и органах. Порядок временного хранения именно носителя гостайны у исполнителя не найден. Примеры AC01 относятся к иному режиму."
+    },
+    {
+      "question_id": "Q010",
+      "title": "Конфиденциальная информация",
+      "card": "questions/01-information-security/Q010.md",
+      "depth": "TARGETED",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B148-157",
+        "AC01:B201-229",
+        "AC01:B232-242",
+        "AC02:B38-60",
+        "AC03:B1512-1529",
+        "AC04:B787-815",
+        "AC01:B149-157",
+        "AC01:B226-229",
+        "AC03:B1519-1529"
+      ],
+      "classification": [
+        "METHOD"
+      ],
+      "discrepancies": [
+        "AA006"
+      ],
+      "kzi_tickets": [
+        "K10",
+        "K12",
+        "K13"
+      ],
+      "comparison": "Сопоставлены ценность, основание ограничения и введение режима. Учет экземпляров и жизненный цикл документа дают примеры исполнения правил."
+    },
+    {
+      "question_id": "Q011",
+      "title": "Несанкционированный доступ",
+      "card": "questions/01-information-security/Q011.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Границы определения НСД в РД.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B68",
+        "AC03:B322-327",
+        "AC03:B618-621",
+        "AC04:B443-456",
+        "AC05:B252-260"
+      ],
+      "classification": [
+        "UNRESOLVED"
+      ],
+      "discrepancies": [
+        "AA016"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Перечни способов НСД в AC03 шире определения через штатные средства в РД. В билетах о СЗИ упор на функции. Указывать документ и объект до классификации."
+    },
+    {
+      "question_id": "Q012",
+      "title": "Персональные данные",
+      "card": "questions/01-information-security/Q012.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1482-1511"
+      ],
+      "classification": [
+        "MATCH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Есть определения, принципы и обязанности оператора. Применимость отдельного основания обработки устанавливается по карточке."
+    },
+    {
+      "question_id": "Q013",
+      "title": "Система защиты ИСПДн",
+      "card": "questions/01-information-security/Q013.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1619-1650"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Уровень защищённости и подбор мер идут последовательно, как в карточке. Осторожно с подменой класса АС уровнем ИСПДн в AC04."
+    },
+    {
+      "question_id": "Q014",
+      "title": "Методика оценки угроз и границы аудита",
+      "card": "questions/01-information-security/Q014.md",
+      "depth": "SCREEN",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC02:B114-115",
+        "AC02:B212-213",
+        "AC03:B1569"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Полезны две формулировки о моделировании угроз и границах тестирования. Ответ об общих правовых основаниях не определяет объём разрешения."
+    },
+    {
+      "question_id": "Q015",
+      "title": "Лицензирование",
+      "card": "questions/01-information-security/Q015.md",
+      "depth": "PRIORITY",
+      "academic_reason": "CR01, развести сроки лицензий двух режимов.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC02:B213",
+        "AC03:B1672-1693"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [
+        "AA017"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Вопрос явно относится к ТЗКИ. Общее указание на бессрочность согласуется с этим контекстом, специальный режим гостайны не сопоставлен. CR01 не разрешается переносом срока."
+    },
+    {
+      "question_id": "Q016",
+      "title": "Сертификация СЗИ",
+      "card": "questions/01-information-security/Q016.md",
+      "depth": "PRIORITY",
+      "academic_reason": "CR02, различать схемы выпуска.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B312-330",
+        "AC03:B1651-1671",
+        "AC03:B1662-1670"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [
+        "AA018"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Указаны испытания и оговорка о схеме. Вместо «часто до пяти» в Q016 различены серия, партия и образец. Профиль из КЗИ описывает требования к объекту оценки."
+    },
+    {
+      "question_id": "Q017",
+      "title": "Аттестация объектов информатизации",
+      "card": "questions/01-information-security/Q017.md",
+      "depth": "TARGETED",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1694-1714",
+        "AC03:B1694-1713"
+      ],
+      "classification": [
+        "ACADEMIC_OUTDATED"
+      ],
+      "discrepancies": [
+        "AA019"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Устная схема работ полезна. Пример трёх лет конфликтует с изложением срока эксплуатации в Q017."
+    },
+    {
+      "question_id": "Q018",
+      "title": "Защита ГИС и иных систем публичного сектора",
+      "card": "questions/01-information-security/Q018.md",
+      "depth": "TARGETED",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1419",
+        "AC03:B1568"
+      ],
+      "classification": [
+        "ACADEMIC_OUTDATED"
+      ],
+      "discrepancies": [
+        "AA020"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Привязка к прежнему приказу требует датировки. Применять разграничение переходов из Q018."
+    },
+    {
+      "question_id": "Q019",
+      "title": "Критическая информационная инфраструктура",
+      "card": "questions/01-information-security/Q019.md",
+      "depth": "PRIORITY",
+      "academic_reason": "CR03, перечень типов объектов КИИ.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1715-1733",
+        "AC01:B338",
+        "AC03:B1719-1725"
+      ],
+      "classification": [
+        "CLASSIFICATION"
+      ],
+      "discrepancies": [
+        "AA021"
+      ],
+      "kzi_tickets": [],
+      "comparison": "АСУ ТП приведена вместе с ИС и сетью. Вариант «и др.» не даёт точного ряда из Q019. Упоминание комиссии в КЗИ не подтверждает порядок категорирования."
+    },
+    {
+      "question_id": "Q020",
+      "title": "Правовой режим электронной подписи",
+      "card": "questions/01-information-security/Q020.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B235",
+        "AC01:B242",
+        "AC04:B399-405",
+        "AC05:B202-211"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Применение УКЭП в СЭД иллюстрирует один сценарий. Виды подписи по правовому режиму отделять от алгоритмов."
+    },
+    {
+      "question_id": "Q021",
+      "title": "Управление информационной безопасностью",
+      "card": "questions/01-information-security/Q021.md",
+      "depth": "PRIORITY",
+      "academic_reason": "PDCA и используемое издание 27001.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B243-284",
+        "AC01:B294-330",
+        "AC01:B335-338",
+        "AC02:B67-69",
+        "AC03:B100-115",
+        "AC03:B238",
+        "AC03:B572-577",
+        "AC03:B626-629",
+        "AC04:B960-997",
+        "AC01:B243-256",
+        "AC01:B264-278",
+        "AC01:B294-316"
+      ],
+      "classification": [
+        "CLASSIFICATION",
+        "METHOD"
+      ],
+      "discrepancies": [
+        "AA008",
+        "AA022"
+      ],
+      "kzi_tickets": [
+        "K16",
+        "K18",
+        "K19"
+      ],
+      "comparison": "В AC03 названы редакция 2021 и PDCA. В КЗИ иерархия документов показывает распределение исполнения. Год и полное обозначение стандарта брать из Q021."
+    },
+    {
+      "question_id": "Q022",
+      "title": "Стадии создания АС",
+      "card": "questions/02-secure-development/Q022.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Этап оценки рисков в действующем и старом стандартах.",
+      "coverage": "NO_MATERIAL",
+      "sources": [],
+      "classification": [
+        "NO_MATERIAL"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Стадии создания АС по ГОСТ Р 59793 и перенос оценки рисков не рассмотрены. Цикл КЗИ и SSDLC описывают другие объекты."
+    },
+    {
+      "question_id": "Q023",
+      "title": "Создание АС в защищённом исполнении",
+      "card": "questions/02-secure-development/Q023.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Как соотносят стадии АС и работы по защите.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B44-53",
+        "AC01:B104-118"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Семь действий КЗИ пересекаются с работами по защите, но не устанавливают стадии АСЗИ и состав их документов. Q058 уже содержит переход к Q023."
+    },
+    {
+      "question_id": "Q024",
+      "title": "Процессы разработки безопасного ПО",
+      "card": "questions/02-secure-development/Q024.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Требуемая детализация 25 процессов и артефактов.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC02:B83-187",
+        "AC04:B1140-1330",
+        "AC02:B141-156",
+        "AC04:B1267-1282"
+      ],
+      "classification": [
+        "CLASSIFICATION"
+      ],
+      "discrepancies": [
+        "AA023"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Повторяются вопросы о числе процессов, структуре описания и связи с SSDLC. Расходятся ответы и подсчёты. Оставить привязку к пунктам и артефактам в Q024."
+    },
+    {
+      "question_id": "Q025",
+      "title": "Угрозы при разработке ПО",
+      "card": "questions/02-secure-development/Q025.md",
+      "depth": "SCREEN",
+      "coverage": "NO_MATERIAL",
+      "sources": [],
+      "classification": [
+        "NO_MATERIAL"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Общие угрозы SSDLC не дают классификации по ГОСТ Р 58412-2019."
+    },
+    {
+      "question_id": "Q026",
+      "title": "Безопасность открытого ПО",
+      "card": "questions/02-secure-development/Q026.md",
+      "depth": "SCREEN",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC02:B160-161",
+        "AC02:B224-225",
+        "AC04:B1200"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Смежный фрагмент о составе зависимостей и лицензиях. Риски открытого репозитория отдельно не разобраны."
+    },
+    {
+      "question_id": "Q027",
+      "title": "Доверенная и безопасная загрузка",
+      "card": "questions/02-secure-development/Q027.md",
+      "depth": "TARGETED",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC04:B648"
+      ],
+      "classification": [
+        "TERMINOLOGY"
+      ],
+      "discrepancies": [
+        "AA024"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Наименование HSM и TPM в заметке нельзя использовать как определение АПМДЗ."
+    },
+    {
+      "question_id": "Q028",
+      "title": "Отказоустойчивость и доступность",
+      "card": "questions/02-secure-development/Q028.md",
+      "depth": "SCREEN",
+      "coverage": "NO_MATERIAL",
+      "sources": [],
+      "classification": [
+        "NO_MATERIAL"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Отказоустойчивость рубежей КЗИ не раскрывает RAID, кластеризацию и резервирование АС."
+    },
+    {
+      "question_id": "Q029",
+      "title": "Непрерывность и восстановление",
+      "card": "questions/02-secure-development/Q029.md",
+      "depth": "SCREEN",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC01:B308",
+        "AC04:B989",
+        "AC04:B1026"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Есть примеры регламента копирования. Не подтверждают формулу 3-2-1, RTO или RPO."
+    },
+    {
+      "question_id": "Q030",
+      "title": "Анализ безопасности ПО",
+      "card": "questions/02-secure-development/Q030.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC02:B99-115",
+        "AC02:B138-140",
+        "AC02:B160-161",
+        "AC02:B224-235",
+        "AC04:B1190-1200"
+      ],
+      "classification": [
+        "MATCH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Различены инструменты и вопросы по результатам работ. Уместна привязка к цели каждой проверки."
+    },
+    {
+      "question_id": "Q031",
+      "title": "Виртуализация и контейнеризация",
+      "card": "questions/02-secure-development/Q031.md",
+      "depth": "SCREEN",
+      "coverage": "NO_MATERIAL",
+      "sources": [],
+      "classification": [
+        "NO_MATERIAL"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Криптоконтейнеры из AC02 не относятся к изоляции процессов и гипервизорам."
+    },
+    {
+      "question_id": "Q032",
+      "title": "Помехоустойчивое кодирование",
+      "card": "questions/03-protection-methods/Q032.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Порядок нумерации битов и записи синдрома.",
+      "coverage": "NO_MATERIAL",
+      "sources": [],
+      "classification": [
+        "NO_MATERIAL"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Отсутствует решение с кодом Хэмминга. Порядок разрядов и синдрома в Q032 сравнить не с чем."
+    },
+    {
+      "question_id": "Q033",
+      "title": "Классы симметричных шифров",
+      "card": "questions/03-protection-methods/Q033.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Состав классов по преобразованию.",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC03:B857-866",
+        "AC04:B859"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Старые ответы группируют примеры по назначению ключей и скорости. Классы преобразований Q033 этим не определяются."
+    },
+    {
+      "question_id": "Q034",
+      "title": "Блочные шифры и режимы",
+      "card": "questions/03-protection-methods/Q034.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Национальное и межгосударственное обозначения, состав режимов.",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC03:B860",
+        "AC03:B1389-1392",
+        "AC04:B859"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Даны AES и режимы в контексте TLS. Нет сопоставления двух ГОСТ 34.13 или полного перечня режимов. По AC03 нельзя выбрать кафедральную редакцию."
+    },
+    {
+      "question_id": "Q035",
+      "title": "Криптографические хеш-функции",
+      "card": "questions/03-protection-methods/Q035.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1017-1121"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Сопоставимы требования к хешу и конструкции. Расширенный ряд семейств оставить справочным."
+    },
+    {
+      "question_id": "Q036",
+      "title": "Асимметричная криптография и ключи",
+      "card": "questions/03-protection-methods/Q036.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B861-866",
+        "AC03:B1181-1194",
+        "AC03:B1383-1393",
+        "AC05:B15"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Есть формулы ключей RSA и примеры разделения функций в протоколе. Схема жизненного цикла сертификата дополняет тему."
+    },
+    {
+      "question_id": "Q037",
+      "title": "Алгоритмы электронной подписи",
+      "card": "questions/03-protection-methods/Q037.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Порядок представления компонент подписи.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1196-1209",
+        "AC04:B406-430",
+        "AC05:B211-238",
+        "AC04:B408-410",
+        "AC05:B214-218",
+        "AC05:B230-238",
+        "AC04:B417-424",
+        "AC05:B211",
+        "AC05:B221-228"
+      ],
+      "classification": [
+        "METHOD",
+        "NOTATION"
+      ],
+      "discrepancies": [
+        "AA025",
+        "AA026"
+      ],
+      "kzi_tickets": [],
+      "comparison": "В AC03 формулы DSA используют R и S, AC05 даёт две компоненты ГОСТ без порядка представления. Сравнивать с вектором Q037 и отдельно с форматом протокола."
+    },
+    {
+      "question_id": "Q038",
+      "title": "Протоколы аутентификации",
+      "card": "questions/03-protection-methods/Q038.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B817-856",
+        "AC03:B949-969",
+        "AC04:B57-72",
+        "AC05:B61-87"
+      ],
+      "classification": [
+        "MATCH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Повторяется Kerberos. Для устного ответа отделить протокол, роли участников и угрозы повтора."
+    },
+    {
+      "question_id": "Q039",
+      "title": "Инфраструктура открытых ключей",
+      "card": "questions/03-protection-methods/Q039.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1122-1180",
+        "AC03:B1215-1235",
+        "AC04:B1-10",
+        "AC05:B1-15"
+      ],
+      "classification": [
+        "MATCH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Роли УЦ и регистрации совпадают по смыслу. Таблица выпуска не заменяет проверку пути и статуса."
+    },
+    {
+      "question_id": "Q040",
+      "title": "Идентификация и аутентификация",
+      "card": "questions/03-protection-methods/Q040.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Виды аутентификации по используемой редакции.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B59",
+        "AC02:B61-64",
+        "AC03:B875-886",
+        "AC03:B2247-2249",
+        "AC04:B433-441",
+        "AC05:B240-250",
+        "AC04:B435-441",
+        "AC05:B242-250"
+      ],
+      "classification": [
+        "CLASSIFICATION"
+      ],
+      "discrepancies": [
+        "AA027"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Вопросы дают три фактора и направление обмена раздельно. Нет достаточной опоры для выбора редакции классификации простой и усиленной аутентификации."
+    },
+    {
+      "question_id": "Q041",
+      "title": "Средства защиты от НСД",
+      "card": "questions/03-protection-methods/Q041.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Что именно классифицируется в билете о СЗИ.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC04:B443-464",
+        "AC05:B252-275",
+        "AC04:B447-464",
+        "AC05:B266-269"
+      ],
+      "classification": [
+        "CLASSIFICATION"
+      ],
+      "discrepancies": [
+        "AA028"
+      ],
+      "kzi_tickets": [],
+      "comparison": "В одинаковом билете 14 используются разные шкалы. Ответ начинать с объекта классификации и реквизитов документа."
+    },
+    {
+      "question_id": "Q042",
+      "title": "Межсетевые экраны и требования ФСТЭК",
+      "card": "questions/03-protection-methods/Q042.md",
+      "depth": "TARGETED",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC04:B483-520",
+        "AC05:B301-334",
+        "AC05:B309-313"
+      ],
+      "classification": [
+        "CLASSIFICATION"
+      ],
+      "discrepancies": [
+        "AA029"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Функции и типы по назначению в AC05 совмещены. Разделить две оси по Q042."
+    },
+    {
+      "question_id": "Q043",
+      "title": "Системы обнаружения вторжений",
+      "card": "questions/03-protection-methods/Q043.md",
+      "depth": "TARGETED",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC04:B521-549",
+        "AC05:B335-365",
+        "AC04:B529-535",
+        "AC05:B338-345"
+      ],
+      "classification": [
+        "TERMINOLOGY"
+      ],
+      "discrepancies": [
+        "AA030"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Сравнимы источник наблюдения и метод анализа. Термин «гибридная» в двух ответах имеет разные основания."
+    },
+    {
+      "question_id": "Q044",
+      "title": "Антивирусная защита",
+      "card": "questions/03-protection-methods/Q044.md",
+      "depth": "SCREEN",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC02:B71",
+        "AC04:B870-882",
+        "AC04:B1075-1077"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Перечень методов и продуктов пригоден для примеров, к классам регулятора его не приравнивать."
+    },
+    {
+      "question_id": "Q045",
+      "title": "Криптографическая защита информации",
+      "card": "questions/03-protection-methods/Q045.md",
+      "depth": "SCREEN",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC02:B218-221",
+        "AC03:B1604",
+        "AC04:B458"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Даны отдельные применения и роль регулятора. Лицензионный и сертификационный режимы СКЗИ не разобраны."
+    },
+    {
+      "question_id": "Q046",
+      "title": "Безопасность СУБД и веб-приложений",
+      "card": "questions/03-protection-methods/Q046.md",
+      "depth": "SCREEN",
+      "coverage": "NO_MATERIAL",
+      "sources": [],
+      "classification": [
+        "NO_MATERIAL"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Названия инструментов веб-анализа не раскрывают конкретные классы угроз СУБД и приложений."
+    },
+    {
+      "question_id": "Q047",
+      "title": "Вредоносное ПО и обнаружение",
+      "card": "questions/03-protection-methods/Q047.md",
+      "depth": "SCREEN",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC03:B21",
+        "AC04:B874-877",
+        "AC04:B1075-1077"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Полезно различение методов анализа и EDR. Сведений о закреплении в разных ОС недостаточно."
+    },
+    {
+      "question_id": "Q048",
+      "title": "SOC и реагирование",
+      "card": "questions/03-protection-methods/Q048.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC02:B77-78",
+        "AC03:B630-654",
+        "AC03:B775-786",
+        "AC04:B550-568",
+        "AC05:B366-389"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Источники событий и расследование дополняют пару SIEM и SOAR. Это часть работы SOC."
+    },
+    {
+      "question_id": "Q049",
+      "title": "Образование технических каналов утечки",
+      "card": "questions/04-information-leakage/Q049.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Границы материально-вещественного канала.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B2084-2117",
+        "AC03:B322-327",
+        "AC03:B618-621",
+        "AC03:B2092-2112"
+      ],
+      "classification": [
+        "CLASSIFICATION"
+      ],
+      "discrepancies": [
+        "AA031"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Четыре основания классификации. Материально-вещественная рубрика включает носители. Q049 полезно отделяет получение признаков от самого хищения."
+    },
+    {
+      "question_id": "Q050",
+      "title": "Речевая информация в акустической и виброакустической среде",
+      "card": "questions/04-information-leakage/Q050.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Предпочитаемая модель разборчивости и обозначения.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B2155-2167",
+        "AC03:B2185-2200",
+        "AC03:B2155-2163"
+      ],
+      "classification": [
+        "UNRESOLVED"
+      ],
+      "discrepancies": [
+        "AA032"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Есть примеры среды и проценты понимания речи. Не названы единица подсчёта, метод и символ коэффициента. Применять оговорки Q050."
+    },
+    {
+      "question_id": "Q051",
+      "title": "Акустоэлектрические преобразования ВТСС",
+      "card": "questions/04-information-leakage/Q051.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Отличие общей модели от реконструкции A2-002, с. 107.",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC03:B2168-2188",
+        "AC03:B2191-2200"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [
+        "AA033"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Микрофонный эффект иллюстрирует преобразование. Локализация в конспекте объединяет разные физические пути. Методика контроля ВТСС и реконструкция прежнего архива не подтверждены."
+    },
+    {
+      "question_id": "Q052",
+      "title": "Закладные устройства акустической разведки",
+      "card": "questions/04-information-leakage/Q052.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B2321-2344",
+        "AC03:B2363-2383",
+        "AC03:B2467-2485"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Есть отдельная классификация и блок о проверках. Каталог моделей не требуется переносить в основной ответ."
+    },
+    {
+      "question_id": "Q053",
+      "title": "Побочные электромагнитные излучения",
+      "card": "questions/04-information-leakage/Q053.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Зона и радиус при разных критериях.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B608-611",
+        "AC03:B2118-2137",
+        "AC03:B2768-2787",
+        "AC03:B2121-2122",
+        "AC03:B2130-2137"
+      ],
+      "classification": [
+        "NOTATION"
+      ],
+      "discrepancies": [
+        "AA034"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Сравнены ТСПИ и ОТСС по функции. Пример с числом для R2 не различает геометрическую область и её размер во всех направлениях."
+    },
+    {
+      "question_id": "Q054",
+      "title": "Электромагнитные наводки",
+      "card": "questions/04-information-leakage/Q054.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Сопоставление R1, r1, штриха и звёздочки.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B2140-2151",
+        "AC03:B2787",
+        "AC03:B2142-2151"
+      ],
+      "classification": [
+        "NOTATION"
+      ],
+      "discrepancies": [
+        "AA035"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Единая запись R1 для двух моделей. Отдельное соответствие штриха и звёздочки по этому документу не устанавливается."
+    },
+    {
+      "question_id": "Q055",
+      "title": "Утечка видовой информации",
+      "card": "questions/04-information-leakage/Q055.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B2204-2243"
+      ],
+      "classification": [
+        "MATCH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Существенное совпадение формулировки про видеонаблюдение. Конспект использует слово «негативного», смысл проверять по содержанию."
+    },
+    {
+      "question_id": "Q056",
+      "title": "Аппаратный перехват клавиатурного ввода",
+      "card": "questions/04-information-leakage/Q056.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC04:B569-625",
+        "AC05:B390-416"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Повторяется билет о клавиатурных и других аппаратных закладках. Для программы отобрать только перехват ввода и защиту."
+    },
+    {
+      "question_id": "Q057",
+      "title": "Аттестация защищаемых помещений",
+      "card": "questions/04-information-leakage/Q057.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Смысл комплексной проверки и пределы открытого описания.",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC03:B467-469",
+        "AC03:B689-694",
+        "AC03:B1694-1714",
+        "AC03:B1694-1710"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [
+        "AA036"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Практический вопрос о паспорте и общий порядок аттестации не образуют методики комплексной проверки помещения. Границы Q057 сохраняются."
+    },
+    {
+      "question_id": "Q058",
+      "title": "Комплексная защита информации",
+      "card": "questions/04-information-leakage/Q058.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Содержание трёх учебных стратегий по этапам.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B4-118",
+        "AC01:B119-157",
+        "AC01:B159-242",
+        "AC01:B243-338",
+        "AC01:B391-408",
+        "AC02:B8-16",
+        "AC04:B679-744",
+        "AC01:B33-40",
+        "AC01:B392-408",
+        "AC01:B54-68",
+        "AC01:B76",
+        "AC01:B86",
+        "AC01:B95",
+        "AC01:B159-180",
+        "AC01:B201-215",
+        "AC01:B233-235",
+        "AC01:B240-242"
+      ],
+      "classification": [
+        "TERMINOLOGY",
+        "CLASSIFICATION",
+        "METHOD"
+      ],
+      "discrepancies": [
+        "AA001",
+        "AA002",
+        "AA003",
+        "AA004",
+        "AA007"
+      ],
+      "kzi_tickets": [
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K07",
+        "K08",
+        "K11",
+        "K14",
+        "K15",
+        "K17",
+        "K21"
+      ],
+      "comparison": "Три стратегии и семишаговый цикл непосредственно сопоставимы. Варианты названий можно дать в скобках. Отличать показатели надёжности, затраты и предпосылки применимости."
+    },
+    {
+      "question_id": "Q059",
+      "title": "Физическая защита и СКУД",
+      "card": "questions/04-information-leakage/Q059.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Что включается в конфигурацию подключения.",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC01:B340-459",
+        "AC01:B460-619",
+        "AC01:B620-739",
+        "AC03:B2244-2267",
+        "AC03:B2599-2652",
+        "AC01:B341-346",
+        "AC01:B410",
+        "AC01:B432-450",
+        "AC01:B462-477",
+        "AC01:B565-588",
+        "AC01:B620-622",
+        "AC01:B438-450",
+        "AC01:B668-681",
+        "AC01:B683-692",
+        "AC01:B721-733",
+        "AC03:B2602-2618",
+        "AC03:B2632",
+        "AC03:B2622-2647"
+      ],
+      "classification": [
+        "TERMINOLOGY",
+        "CLASSIFICATION",
+        "DEPTH",
+        "UNRESOLVED",
+        "UNIVERSITY_EMPHASIS"
+      ],
+      "discrepancies": [
+        "AA009",
+        "AA010",
+        "AA011",
+        "AA012",
+        "AA037",
+        "AA038"
+      ],
+      "kzi_tickets": [
+        "K20",
+        "K22",
+        "K23",
+        "K24",
+        "K25",
+        "K26",
+        "K27",
+        "K28",
+        "K29",
+        "K30"
+      ],
+      "comparison": "КЗИ раскрывает функции и оценку СФЗ. В AC03 отдельно спрашивают изменение подключения при переходе к смарт-картам. Разделить устройство, интерфейс, топологию и режим управления."
+    },
+    {
+      "question_id": "Q060",
+      "title": "Базовые сетевые протоколы",
+      "card": "questions/05-network-security/Q060.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC04:B173-368",
+        "AC05:B124-162"
+      ],
+      "classification": [
+        "MATCH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Повторены ситуации с ICMP, UDP, TCP и DHCP. Основной акцент старых билетов на угрозах."
+    },
+    {
+      "question_id": "Q061",
+      "title": "Преобразование сетевых адресов",
+      "card": "questions/05-network-security/Q061.md",
+      "depth": "PRIORITY",
+      "academic_reason": "Сопоставление исторических названий NAT с современными осями.",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC03:B1309"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "NAT встречается в пояснении к ESP. Нет классификации привязок, фильтрации и исторических названий, поэтому контекст косвенный."
+    },
+    {
+      "question_id": "Q062",
+      "title": "Сегментация и маршрутизация",
+      "card": "questions/05-network-security/Q062.md",
+      "depth": "SCREEN",
+      "coverage": "NO_MATERIAL",
+      "sources": [],
+      "classification": [
+        "NO_MATERIAL"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Нет содержательного сопоставления сегментации, OSPF и BGP."
+    },
+    {
+      "question_id": "Q063",
+      "title": "Адресация и DNS",
+      "card": "questions/05-network-security/Q063.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC02:B204-205",
+        "AC04:B369-398",
+        "AC05:B163-201"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Вопрос о разрешении имён и блок о DNS дополняют угрозы, структура адресации раскрыта слабее."
+    },
+    {
+      "question_id": "Q064",
+      "title": "Отказ в обслуживании и фильтрация",
+      "card": "questions/05-network-security/Q064.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC04:B173-310",
+        "AC04:B369-398",
+        "AC05:B124-142",
+        "AC05:B163-181"
+      ],
+      "classification": [
+        "MATCH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Сопоставимы примеры перегрузки и отражения. Один вопрос встречается в двух версиях списка."
+    },
+    {
+      "question_id": "Q065",
+      "title": "Технологии экранирования и DMZ",
+      "card": "questions/05-network-security/Q065.md",
+      "depth": "SCREEN",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC04:B483-494",
+        "AC05:B301-323"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Есть варианты фильтрации и функций экранов. Топологии DMZ по этим примерам не устанавливаются."
+    },
+    {
+      "question_id": "Q066",
+      "title": "Туннелирование и проксирование",
+      "card": "questions/05-network-security/Q066.md",
+      "depth": "TARGETED",
+      "coverage": "DIRECT",
+      "sources": [
+        "AC03:B1236-1315",
+        "AC03:B1309"
+      ],
+      "classification": [
+        "UNRESOLVED"
+      ],
+      "discrepancies": [
+        "AA039"
+      ],
+      "kzi_tickets": [],
+      "comparison": "Блок о туннелях полезен для различения AH и ESP. Оговорка о внешнем заголовке требует осторожности."
+    },
+    {
+      "question_id": "Q067",
+      "title": "Эшелонированная защита корпоративной сети",
+      "card": "questions/05-network-security/Q067.md",
+      "depth": "SCREEN",
+      "coverage": "CONTEXT",
+      "sources": [
+        "AC01:B33-40",
+        "AC01:B392-408",
+        "AC04:B686-744"
+      ],
+      "classification": [
+        "DEPTH"
+      ],
+      "discrepancies": [],
+      "kzi_tickets": [],
+      "comparison": "Многоуровневость как аналогия. Организационные уровни и сетевые рубежи имеют разные основания деления."
+    }
+  ],
+  "kzi_tickets": [
+    {
+      "id": "K01",
+      "title": "Комплексная защита информации – сущность и задачи",
+      "source": "AC01:B4-30",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T02",
+      "card_lines": "32-36",
+      "category": "CLASSIFICATION",
+      "result": "Задачи сгруппированы по организационной, технической и физической работе. После третьего заголовка идут также ключи и аудит. Для ответа использовать группы как ориентир и показать связь мер на одном процессе."
+    },
+    {
+      "id": "K02",
+      "title": "Структура и характеристики комплексной защиты объекта",
+      "source": "AC01:B31-42",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T01",
+      "card_lines": "62-70",
+      "category": "TERMINOLOGY",
+      "result": "Кольца на B34 ведут от информации и документа к режиму, программам, аппаратуре и охране. В карточке эшелонирование отделено от надёжности. Сохранить это различие."
+    },
+    {
+      "id": "K03",
+      "title": "Принципы построения и этапы разработки комплексной защиты информации объекта",
+      "source": "AC01:B43-69",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T02",
+      "card_lines": "76-85",
+      "category": "CLASSIFICATION",
+      "result": "Семь этапов B44–53 совпадают с Q058, строки 165–175. Среди принципов отдельно названы постоянство и неизбежность наказания. Различать отказ в доступе и последующую ответственность."
+    },
+    {
+      "id": "K04",
+      "title": "Упреждающая стратегия комплексной защиты информации",
+      "source": "AC01:B70-79",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T03",
+      "card_lines": "91-97",
+      "category": "TERMINOLOGY",
+      "result": "Упреждающая названа проактивной. Опора на унифицированную защищённую технологию совпадает. Абсолютную гарантию B76 оставить за рамками ответа."
+    },
+    {
+      "id": "K05",
+      "title": "Наступательная стратегия комплексной защиты информации",
+      "source": "AC01:B80-88",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T04",
+      "card_lines": "105-111",
+      "category": "UNIVERSITY_EMPHASIS",
+      "result": "Наступательная названа активной. Показать влияние на архитектуру до выбора средств. В B86 зависимость затрат названа экспоненциальной без параметров модели."
+    },
+    {
+      "id": "K06",
+      "title": "Оборонительная стратегия комплексной защиты информации",
+      "source": "AC01:B89-97",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T04",
+      "card_lines": "105-115",
+      "category": "METHOD",
+      "result": "Оборонительная названа пассивной. Граф имеющейся структуры и схема обработки объясняют ограничения проекта. Прочерки B95 не означают запрет анализа."
+    },
+    {
+      "id": "K07",
+      "title": "Жизненный цикл организации работ по комплексной защите информации на объекте",
+      "source": "AC01:B98-115",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T02",
+      "card_lines": "165-175",
+      "category": "MATCH",
+      "result": "B104 повторяет рисунок B44. После контроля предполагается возврат к оценке. Цикличность в карточке выражена пересмотром предыдущих решений."
+    },
+    {
+      "id": "K08",
+      "title": "Содержание и последовательность работ по комплексной защите информации на объекте",
+      "source": "AC01:B116-118",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T02",
+      "card_lines": "165-178",
+      "category": "UNRESOLVED",
+      "result": "B117–118 отсылают к билетам 7 и 3 с явным сомнением составителя. Самостоятельного второго алгоритма здесь нет. Не отождествлять со стадиями Q022."
+    },
+    {
+      "id": "K09",
+      "title": "Критерии ценности информации и направления ее формирования",
+      "source": "AC01:B119-147",
+      "question_id": "Q001",
+      "subtopic_id": "Q001-T01",
+      "card_lines": "35-37",
+      "category": "UNIVERSITY_EMPHASIS",
+      "result": "Прибыль и ущерб дополнены правовой, научной, технической и технологической ценностью. Пример из переговоров годится для вопроса о том, что защищают."
+    },
+    {
+      "id": "K10",
+      "title": "Выявление конфиденциальности сведений",
+      "source": "AC01:B148-158",
+      "question_id": "Q010",
+      "subtopic_id": "Q010-T03",
+      "card_lines": "100-110",
+      "category": "METHOD",
+      "result": "Интерес конкурента и ценность используются для отбора сведений. Критерии внутреннего отбора отделить от основания ограничения и условий режима."
+    },
+    {
+      "id": "K11",
+      "title": "Угрозы конфиденциальному документу",
+      "source": "AC01:B159-200",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T02",
+      "card_lines": "52-58",
+      "category": "METHOD",
+      "result": "Перечень угроз начинается до издания документа, включая лишние сведения, версии и копии. Удобно сопоставить с проверкой допустимого состава выписки."
+    },
+    {
+      "id": "K12",
+      "title": "Носители конфиденциальных сведений",
+      "source": "AC01:B201-223",
+      "question_id": "Q010",
+      "subtopic_id": "Q010-T03",
+      "card_lines": "106-110",
+      "category": "DEPTH",
+      "result": "Учёт носителя до записи, номер и признаки целостности раскрывают делопроизводство. Не переносить в Q009 как общий порядок хранения гостайны."
+    },
+    {
+      "id": "K13",
+      "title": "Перечень конфиденциальных сведений",
+      "source": "AC01:B224-231",
+      "question_id": "Q010",
+      "subtopic_id": "Q010-T03",
+      "card_lines": "106-110",
+      "category": "UNIVERSITY_EMPHASIS",
+      "result": "Перечень связывает срок, гриф и должности. Для режима коммерческой тайны в Q010 предусмотрены также контроль обращения, договоры и маркировка."
+    },
+    {
+      "id": "K14",
+      "title": "Жизненный цикл открытого документа",
+      "source": "AC01:B232-238",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T02",
+      "card_lines": "52-58",
+      "category": "METHOD",
+      "result": "B233 и B235 показывают открытый маршрут на бумаге и в СЭД, двойную регистрацию и копии. В Q058 тот же процесс разобран через контрольные вопросы."
+    },
+    {
+      "id": "K15",
+      "title": "Жизненный цикл конфиденциального документа",
+      "source": "AC01:B239-242",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T02",
+      "card_lines": "52-58",
+      "category": "METHOD",
+      "result": "B240–242 добавляют основание, учтённые экземпляры, гриф и решение комиссии. Иллюстрация охватывает архив и контроль шире сопроводительной таблицы."
+    },
+    {
+      "id": "K16",
+      "title": "Документированная система защиты информации",
+      "source": "AC01:B243-263",
+      "question_id": "Q021",
+      "subtopic_id": "Q021-T01",
+      "card_lines": "84-91",
+      "category": "CLASSIFICATION",
+      "result": "Пакет документов выстроен по трём уровням над внешней нормативной основой. PDCA описывает изменения во времени. Оси можно сопоставлять без взаимной замены."
+    },
+    {
+      "id": "K17",
+      "title": "Политика и Концепция информационной безопасности",
+      "source": "AC01:B264-293",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T03",
+      "card_lines": "89-91",
+      "category": "TERMINOLOGY",
+      "result": "Политика трактуется и как целый пакет, и как документ руководства. Концепция задаёт систему взглядов. Оговорить смысл перед сравнением со стратегией."
+    },
+    {
+      "id": "K18",
+      "title": "Регламент информационной безопасности и Профиль защиты информации",
+      "source": "AC01:B294-333",
+      "question_id": "Q021",
+      "subtopic_id": "Q021-T01",
+      "card_lines": "84-91",
+      "category": "UNIVERSITY_EMPHASIS",
+      "result": "Регламент описывает обязанности, профиль задаёт требования к объекту оценки. Уточнение B312–316 содержательнее краткой пары «люди и техника»."
+    },
+    {
+      "id": "K19",
+      "title": "Организационно распорядительные документы по защите информации",
+      "source": "AC01:B334-339",
+      "question_id": "Q021",
+      "subtopic_id": "Q021-T01",
+      "card_lines": "84-91",
+      "category": "METHOD",
+      "result": "Билет состоит преимущественно из B335–338. Положения о службах, планы, инструкции, журналы и комиссии связывают решения руководства с исполнителями. Сохранить как пример структуры."
+    },
+    {
+      "id": "K20",
+      "title": "Система физической защиты – типовые задачи и способы ее реализации",
+      "source": "AC01:B340-390",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T02",
+      "card_lines": "36-38",
+      "category": "TERMINOLOGY",
+      "result": "Пассивному сдерживанию противопоставлены три активные функции. Все четыре есть в Q059. Это деление не совпадает с тремя стратегиями Q058."
+    },
+    {
+      "id": "K21",
+      "title": "Основные характеристики системы физической защиты",
+      "source": "AC01:B391-408",
+      "question_id": "Q058",
+      "subtopic_id": "Q058-T01",
+      "card_lines": "62-70",
+      "category": "MATCH",
+      "result": "Эшелонирование, ограничение последствий отказов и сбалансированность сопоставимы с характеристиками Q058. В B404 оговорена недостижимость полного баланса."
+    },
+    {
+      "id": "K22",
+      "title": "Принципы обеспечения эффективности системы физической защиты",
+      "source": "AC01:B409-431",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T04",
+      "card_lines": "75-83",
+      "category": "METHOD",
+      "result": "B410 связывает функции, а карточка показывает входы и результаты подсистем. Уточнять, что функции и перечень оборудования относятся к разным уровням описания."
+    },
+    {
+      "id": "K23",
+      "title": "Связь между функциями системы физической защиты",
+      "source": "AC01:B432-459",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T04",
+      "card_lines": "75-83",
+      "category": "DEPTH",
+      "result": "На B438, B446, B449 три графика с разными осями. При чтении B450 различать моменты T0, TA, T1, TC и длительности. Подписи нужны для разбора рисунка."
+    },
+    {
+      "id": "K24",
+      "title": "Силы реагирования системы физической защиты, основные принципы их организации",
+      "source": "AC01:B460-514",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T03",
+      "card_lines": "69-81",
+      "category": "CLASSIFICATION",
+      "result": "B462 делит охрану по форме организации. Карточка распределяет ответственность по функциям. Схема без даты не удостоверяет действующие полномочия ведомств."
+    },
+    {
+      "id": "K25",
+      "title": "Применение технических средств охраны",
+      "source": "AC01:B515-619",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T03",
+      "card_lines": "75-83",
+      "category": "UNIVERSITY_EMPHASIS",
+      "result": "В B565–588 СКУД связана с учётом, наблюдением и другими системами. Каталог оборудования шире вопроса о взаимодействии."
+    },
+    {
+      "id": "K26",
+      "title": "Применение инженерных средств и сооружений охраны",
+      "source": "AC01:B620-666",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T03",
+      "card_lines": "71-80",
+      "category": "DEPTH",
+      "result": "Инженерные сооружения рассматриваются отдельно от технических средств. В карточке это часть организации границ зон. Строительные подробности вторичны."
+    },
+    {
+      "id": "K27",
+      "title": "Пути и стратегии нарушителя",
+      "source": "AC01:B667-677",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T04",
+      "card_lines": "75-83",
+      "category": "CLASSIFICATION",
+      "result": "Слово «стратегия» характеризует сценарий нарушителя. Это другой субъект, чем проектировщик в Q058. Таблица B668 повторяется в B707."
+    },
+    {
+      "id": "K28",
+      "title": "Диаграмма последовательности действий нарушителя",
+      "source": "AC01:B678-682",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T04",
+      "card_lines": "87-101",
+      "category": "METHOD",
+      "result": "B680 содержит три изображения одной модели от плана зон до диаграммы. Не смешивать уровни физической защиты с топологией сети СКУД."
+    },
+    {
+      "id": "K29",
+      "title": "Качественный анализ системы физической защиты",
+      "source": "AC01:B683-703",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T04",
+      "card_lines": "75-83",
+      "category": "DEPTH",
+      "result": "B688 задаёт пять словесных градаций с условными весами. B692 указывает зависимость от эксперта. Это шкала примера без калибровки по измерениям."
+    },
+    {
+      "id": "K30",
+      "title": "Количественный анализ систем физической защиты",
+      "source": "AC01:B704-739",
+      "question_id": "Q059",
+      "subtopic_id": "Q059-T04",
+      "card_lines": "75-83",
+      "category": "UNRESOLVED",
+      "result": "B721–733 сопоставляют два набора исходных данных. Есть расхождение текста с таблицей и вопрос округления. Отметить в указателе до применения числового примера."
+    }
+  ]
+}
