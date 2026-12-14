@@ -1,0 +1,3337 @@
+{
+  "task": "GOS-2027-STUDENT-HANDBOOK-01",
+  "base_commit": "7dbd8a8fc27598bdb13c240f8a443ecd2ad076fe",
+  "program": "questions/QUESTIONS.json",
+  "outcomes": "learning/LEARNING_OUTCOMES.json",
+  "location_rule": "Пути от корня репозитория. В файле handbook ищите точный подзаголовок heading внутри ответа. Поле also перечисляет дополнительные подзаголовки этого же ответа.",
+  "assessment_rule": "Оценено раскрытие учебного результата по имеющейся базе. COVERED_WITH_KNOWN_LIMITATION сохраняет оговорку из limitation, в том числе частичность доказательств Q009-T01. Оценка вопроса учитывает все его подтемы. Статусы доказательств и исходных карточек не меняются.",
+  "questions": [
+    {
+      "question_id": "Q001",
+      "source": "questions/01-information-security/Q001.md",
+      "handbook": "handbook/01-information-security/Q001.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q001-T01",
+          "title": "Информация как объект защиты",
+          "heading": "Что защищаем",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q001-T02",
+          "title": "Свойства защищаемой информации",
+          "heading": "Что защищаем",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q001-T03",
+          "title": "Основания категоризации",
+          "heading": "Два основания деления",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q001-T04",
+          "title": "Характеристика категорий",
+          "heading": "Два основания деления",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q001-T05",
+          "title": "Определение защиты информации",
+          "heading": "Как обеспечивают безопасность",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q001-T06",
+          "title": "Определение информационной безопасности",
+          "heading": "Как обеспечивают безопасность",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q001-T07",
+          "title": "Направления защиты",
+          "heading": "Как обеспечивают безопасность",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q002",
+      "source": "questions/01-information-security/Q002.md",
+      "handbook": "handbook/01-information-security/Q002.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q002-T01",
+          "title": "Понятие угрозы",
+          "heading": "Как возникает риск",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q002-T02",
+          "title": "Критерии классификации угроз",
+          "heading": "Как классифицировать угрозу",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q002-T03",
+          "title": "Понятие уязвимости",
+          "heading": "Как возникает риск",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q002-T04",
+          "title": "Базы данных уязвимостей",
+          "heading": "Как читать запись об уязвимости",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Для расчёта по методике ФСТЭК от 30.06.2025 интервалы долей пересекаются на 50 %. Техническая оценка не определяет риск организации."
+        },
+        {
+          "id": "Q002-T05",
+          "title": "Связь источника, угрозы, уязвимости и риска",
+          "heading": "Как возникает риск",
+          "status": "COVERED",
+          "also": [
+            "Как читать запись об уязвимости"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q003",
+      "source": "questions/01-information-security/Q003.md",
+      "handbook": "handbook/01-information-security/Q003.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q003-T01",
+          "title": "Матричная модель и представление прав",
+          "heading": "Запрос и матрица прав",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q003-T02",
+          "title": "Мандатная модель и правила доступа",
+          "heading": "Какие ещё условия проверяют",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q003-T03",
+          "title": "Ролевая модель и назначение прав",
+          "heading": "Какие ещё условия проверяют",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q003-T04",
+          "title": "Атрибутная модель и вычисление решения",
+          "heading": "Какие ещё условия проверяют",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q003-T05",
+          "title": "Сравнение достоинств моделей",
+          "heading": "Выбор модели",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q003-T06",
+          "title": "Сравнение недостатков моделей",
+          "heading": "Выбор модели",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q003-T07",
+          "title": "Классы задач управления доступом",
+          "heading": "Задачи по моменту контроля",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q003-T08",
+          "title": "Примеры задач и выбор модели",
+          "heading": "Задачи по моменту контроля",
+          "status": "COVERED",
+          "also": [
+            "Выбор модели"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q004",
+      "source": "questions/01-information-security/Q004.md",
+      "handbook": "handbook/01-information-security/Q004.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q004-T01",
+          "title": "Политика целостности Биба",
+          "heading": "Биба и направление влияния",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q004-T02",
+          "title": "Модель Кларка–Вилсона",
+          "heading": "Кларк и Вилсон о допустимом изменении",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q004-T03",
+          "title": "Хорошо сформированные транзакции",
+          "heading": "Кларк и Вилсон о допустимом изменении",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q004-T04",
+          "title": "Разделение обязанностей в модели Кларка–Вилсона",
+          "heading": "Кларк и Вилсон о допустимом изменении",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q004-T05",
+          "title": "Модель Брюера–Нэша и конфликт интересов",
+          "heading": "Китайская стена Брюера и Нэша",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "T03. Правило записи Брюера и Нэша для очищенных сведений независимо не подтверждено."
+        }
+      ]
+    },
+    {
+      "question_id": "Q005",
+      "source": "questions/01-information-security/Q005.md",
+      "handbook": "handbook/01-information-security/Q005.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q005-T01",
+          "title": "Структура государственной системы",
+          "heading": "Две системы и их участники",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q005-T02",
+          "title": "Ограничение доступа",
+          "heading": "Когда доступ можно ограничить",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q005-T03",
+          "title": "Состав регуляторов",
+          "heading": "Кто за что отвечает",
+          "status": "COVERED",
+          "also": [
+            "Две системы и их участники"
+          ]
+        },
+        {
+          "id": "Q005-T04",
+          "title": "Полномочия и разграничение компетенции",
+          "heading": "Кто за что отвечает",
+          "status": "COVERED",
+          "also": [
+            "Две системы и их участники"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q006",
+      "source": "questions/01-information-security/Q006.md",
+      "handbook": "handbook/01-information-security/Q006.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q006-T01",
+          "title": "Состав неправомерного доступа по ст. 272",
+          "heading": "Компьютерная информация и четыре последствия",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q006-T02",
+          "title": "Составы, связанные с компьютерной информацией о персональных данных, в пределах указанного диапазона",
+          "heading": "Компьютерная информация и четыре последствия",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q006-T03",
+          "title": "Состав по ст. 273",
+          "heading": "Компьютерная информация и четыре последствия",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q006-T04",
+          "title": "Состав по ст. 274",
+          "heading": "Компьютерная информация и четыре последствия",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q006-T05",
+          "title": "Состав по ст. 274.1",
+          "heading": "Специальные составы",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q006-T06",
+          "title": "Состав по ст. 274.2",
+          "heading": "Специальные составы",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q006-T07",
+          "title": "Административная ответственность",
+          "heading": "Административная ответственность",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q006-T08",
+          "title": "Дисциплинарная ответственность",
+          "heading": "Дисциплинарная ответственность",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q007",
+      "source": "questions/01-information-security/Q007.md",
+      "handbook": "handbook/01-information-security/Q007.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q007-T01",
+          "title": "Иерархия источников",
+          "heading": "Откуда возникает обязанность",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q007-T02",
+          "title": "Перечень нормативных и методических документов",
+          "heading": "От закона до рабочего места",
+          "status": "COVERED",
+          "also": [
+            "Откуда возникает обязанность"
+          ]
+        },
+        {
+          "id": "Q007-T03",
+          "title": "Положения Доктрины ИБ РФ",
+          "heading": "Доктрина информационной безопасности РФ",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q008",
+      "source": "questions/01-information-security/Q008.md",
+      "handbook": "handbook/01-information-security/Q008.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q008-T01",
+          "title": "Сфера действия закона №5485-1",
+          "heading": "Что охраняет закон",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q008-T02",
+          "title": "Основные понятия закона",
+          "heading": "Что охраняет закон",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q008-T03",
+          "title": "Отнесение сведений к государственной тайне",
+          "heading": "Как вводят ограничения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q008-T04",
+          "title": "Порядок засекречивания сведений и носителей",
+          "heading": "Как вводят ограничения",
+          "status": "COVERED",
+          "also": [
+            "Степень и реквизиты"
+          ]
+        },
+        {
+          "id": "Q008-T05",
+          "title": "Порядок рассекречивания сведений и носителей",
+          "heading": "Как снимают ограничения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q008-T06",
+          "title": "Грифы секретности",
+          "heading": "Степень и реквизиты",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q008-T07",
+          "title": "Реквизиты носителей",
+          "heading": "Степень и реквизиты",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q009",
+      "source": "questions/01-information-security/Q009.md",
+      "handbook": "handbook/01-information-security/Q009.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q009-T01",
+          "title": "Хранение сведений и носителей",
+          "heading": "Хранение и движение носителей",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Черновик, частичная опора Q009-T01. E009-03 сохраняет PARTIAL, V003 отложено. Не подтверждён универсальный порядок временного хранения у исполнителя при перерыве и в конце дня."
+        },
+        {
+          "id": "Q009-T02",
+          "title": "Требования к помещениям",
+          "heading": "Что требуется от помещения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q009-T03",
+          "title": "Органы защиты гостайны",
+          "heading": "Органы защиты",
+          "status": "COVERED",
+          "also": [
+            "Хранение и движение носителей"
+          ]
+        },
+        {
+          "id": "Q009-T04",
+          "title": "Контроль обеспечения защиты",
+          "heading": "Контроль и надзор",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q010",
+      "source": "questions/01-information-security/Q010.md",
+      "handbook": "handbook/01-information-security/Q010.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q010-T01",
+          "title": "Определение конфиденциальной информации",
+          "heading": "Обязанность получателя",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q010-T02",
+          "title": "Категории конфиденциальной информации",
+          "heading": "Семь групп по Указу Президента № 188",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q010-T03",
+          "title": "Правовые основания ограничения доступа",
+          "heading": "Обязанность получателя",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q010-T04",
+          "title": "Сведения с открытым доступом по закону",
+          "heading": "Что оставляют открытым",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q010-T05",
+          "title": "Нормативные документы по защите",
+          "heading": "Когда возникает коммерческая тайна",
+          "status": "COVERED",
+          "also": [
+            "Обязанность получателя",
+            "Что оставляют открытым"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q011",
+      "source": "questions/01-information-security/Q011.md",
+      "handbook": "handbook/01-information-security/Q011.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q011-T01",
+          "title": "Определение НСД",
+          "heading": "Какое правило нарушено",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q011-T02",
+          "title": "Понятие и виды каналов НСД",
+          "heading": "Каким путём получили доступ",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q011-T03",
+          "title": "Типовые причины",
+          "heading": "Почему путь оказался открыт",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q011-T04",
+          "title": "Нормативные и методические документы ФСТЭК",
+          "heading": "На какие документы опираться",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q012",
+      "source": "questions/01-information-security/Q012.md",
+      "handbook": "handbook/01-information-security/Q012.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q012-T01",
+          "title": "Основные понятия 152-ФЗ",
+          "heading": "Кто и что обрабатывает",
+          "status": "COVERED",
+          "also": [
+            "Сначала законность"
+          ]
+        },
+        {
+          "id": "Q012-T02",
+          "title": "Требования к защите при обработке в ИСПДн",
+          "heading": "Как выбрать уровень защищённости",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "CR21. Ровно 100 000 сторонних субъектов в ветвях со строгими неравенствами № 1119 не дают однозначного выбора.",
+          "also": [
+            "Защита и реагирование"
+          ]
+        },
+        {
+          "id": "Q012-T03",
+          "title": "Нормативная база ИСПДн",
+          "heading": "Сначала законность",
+          "status": "COVERED",
+          "also": [
+            "Как выбрать уровень защищённости",
+            "Защита и реагирование"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q013",
+      "source": "questions/01-information-security/Q013.md",
+      "handbook": "handbook/01-information-security/Q013.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q013-T01",
+          "title": "Порядок построения системы защиты",
+          "heading": "От процесса к проверяемой защите",
+          "status": "COVERED",
+          "also": [
+            "Пятнадцать групп мер приказа № 21"
+          ]
+        },
+        {
+          "id": "Q013-T02",
+          "title": "Состав и содержание организационных мер",
+          "heading": "Организационные решения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q013-T03",
+          "title": "Состав и содержание технических мер",
+          "heading": "Пятнадцать групп мер приказа № 21",
+          "status": "COVERED",
+          "also": [
+            "От процесса к проверяемой защите"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q014",
+      "source": "questions/01-information-security/Q014.md",
+      "handbook": "handbook/01-information-security/Q014.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q014-T01",
+          "title": "Оценка угроз по методике ФСТЭК",
+          "heading": "Три этапа оценки угроз",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q014-T02",
+          "title": "Назначение и пределы тестирования на проникновение",
+          "heading": "Что разрешено проверить",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q014-T03",
+          "title": "Тактики и техники MITRE ATT&CK",
+          "heading": "Роль MITRE ATT&CK",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q014-T04",
+          "title": "Правовые границы аудита",
+          "heading": "Что разрешено проверить",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q015",
+      "source": "questions/01-information-security/Q015.md",
+      "handbook": "handbook/01-information-security/Q015.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q015-T01",
+          "title": "Нормативная база лицензирования",
+          "heading": "Что именно разрешает лицензия",
+          "status": "COVERED",
+          "also": [
+            "Особый режим гостайны"
+          ]
+        },
+        {
+          "id": "Q015-T02",
+          "title": "Виды лицензируемой деятельности",
+          "heading": "Что именно разрешает лицензия",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q015-T03",
+          "title": "Лицензирующие органы",
+          "heading": "Что именно разрешает лицензия",
+          "status": "COVERED",
+          "also": [
+            "Особый режим гостайны"
+          ]
+        },
+        {
+          "id": "Q015-T04",
+          "title": "Понятие лицензионных требований",
+          "heading": "Требования и срок",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q015-T05",
+          "title": "Срок действия лицензии",
+          "heading": "Требования и срок",
+          "status": "COVERED",
+          "also": [
+            "Особый режим гостайны"
+          ]
+        },
+        {
+          "id": "Q015-T06",
+          "title": "Приостановление лицензии",
+          "heading": "Приостановление по статье 20",
+          "status": "COVERED",
+          "also": [
+            "Особый режим гостайны"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q016",
+      "source": "questions/01-information-security/Q016.md",
+      "handbook": "handbook/01-information-security/Q016.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q016-T01",
+          "title": "Структура государственной системы сертификации",
+          "heading": "Что подтверждают и кто участвует",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q016-T02",
+          "title": "Нормативная база сертификации",
+          "heading": "Что подтверждают и кто участвует",
+          "status": "COVERED",
+          "also": [
+            "Шесть уровней доверия"
+          ]
+        },
+        {
+          "id": "Q016-T03",
+          "title": "Сертификат соответствия",
+          "heading": "Что означает сертификат",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q016-T04",
+          "title": "Срок действия сертификата",
+          "heading": "Что означает сертификат",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q016-T05",
+          "title": "Условия и возможность продления",
+          "heading": "Как продлевают серию",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q016-T06",
+          "title": "Уровни доверия к средствам ТЗИ и обеспечения безопасности ИТ",
+          "heading": "Шесть уровней доверия",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Полные требования УД 1–3 непубличны. По приказу № 205 известна отмена отдельных положений, первый день применения не установлен."
+        }
+      ]
+    },
+    {
+      "question_id": "Q017",
+      "source": "questions/01-information-security/Q017.md",
+      "handbook": "handbook/01-information-security/Q017.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q017-T01",
+          "title": "Понятие объекта информатизации",
+          "heading": "Что оценивают",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q017-T02",
+          "title": "Назначение аттестации",
+          "heading": "Что оценивают",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q017-T03",
+          "title": "Основные документы",
+          "heading": "Что оценивают",
+          "status": "COVERED",
+          "also": [
+            "От программы до заключения"
+          ]
+        },
+        {
+          "id": "Q017-T04",
+          "title": "Участники аттестации",
+          "heading": "От программы до заключения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q017-T05",
+          "title": "Мероприятия аттестации",
+          "heading": "От программы до заключения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q017-T06",
+          "title": "Аттестат соответствия",
+          "heading": "От программы до заключения",
+          "status": "COVERED",
+          "also": [
+            "Как сохраняют действие аттестата"
+          ]
+        },
+        {
+          "id": "Q017-T07",
+          "title": "Условия действия аттестата",
+          "heading": "Как сохраняют действие аттестата",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "CR81. Применимость методов периодического контроля по п. 31(1) к отдельной переговорной требует разъяснения."
+        },
+        {
+          "id": "Q017-T08",
+          "title": "Срок действия аттестата",
+          "heading": "Как сохраняют действие аттестата",
+          "status": "COVERED",
+          "also": [
+            "От программы до заключения"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q018",
+      "source": "questions/01-information-security/Q018.md",
+      "handbook": "handbook/01-information-security/Q018.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q018-T01",
+          "title": "Требования к ГИС",
+          "heading": "Четыре группы систем",
+          "status": "COVERED",
+          "also": [
+            "Расчёт класса защищённости",
+            "От проекта до вывода из эксплуатации"
+          ]
+        },
+        {
+          "id": "Q018-T02",
+          "title": "Сфера требований к иным ИС госорганов",
+          "heading": "Четыре группы систем",
+          "status": "COVERED",
+          "also": [
+            "Какие приказы действуют",
+            "От проекта до вывода из эксплуатации"
+          ]
+        },
+        {
+          "id": "Q018-T03",
+          "title": "Сфера требований к ИС государственных унитарных предприятий",
+          "heading": "Четыре группы систем",
+          "status": "COVERED",
+          "also": [
+            "Какие приказы действуют",
+            "От проекта до вывода из эксплуатации"
+          ]
+        },
+        {
+          "id": "Q018-T04",
+          "title": "Сфера требований к ИС государственных учреждений",
+          "heading": "Четыре группы систем",
+          "status": "COVERED",
+          "also": [
+            "Какие приказы действуют",
+            "От проекта до вывода из эксплуатации"
+          ]
+        },
+        {
+          "id": "Q018-T05",
+          "title": "Нормативная база для всех указанных систем",
+          "heading": "Какие приказы действуют",
+          "status": "COVERED",
+          "also": [
+            "Сроки контроля и переход"
+          ]
+        },
+        {
+          "id": "Q018-T06",
+          "title": "Организация защиты на жизненном цикле",
+          "heading": "От проекта до вывода из эксплуатации",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "CR22. Итог по направлениям и границы шкалы зрелости неоднозначны. В пп. 31–32 разные обозначения, новая редакция п. 32 предусмотрена с 01.03.2027.",
+          "also": [
+            "Расчёт класса защищённости",
+            "Сроки контроля и переход"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q019",
+      "source": "questions/01-information-security/Q019.md",
+      "handbook": "handbook/01-information-security/Q019.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q019-T01",
+          "title": "Понятие и виды объектов КИИ",
+          "heading": "Субъекты и объекты КИИ",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q019-T02",
+          "title": "Нормативная база КИИ",
+          "heading": "Субъекты и объекты КИИ",
+          "status": "COVERED",
+          "also": [
+            "Как определяют категорию",
+            "Защита значимых объектов",
+            "ГосСОПКА и сроки",
+            "Переходные сроки"
+          ]
+        },
+        {
+          "id": "Q019-T03",
+          "title": "Принципы категорирования",
+          "heading": "Как определяют категорию",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q019-T04",
+          "title": "Этапы категорирования",
+          "heading": "Как определяют категорию",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "CR09. Срок и начало отсчёта в ч. 5 ст. 7 № 187-ФЗ и п. 17 Правил № 127 различаются."
+        },
+        {
+          "id": "Q019-T05",
+          "title": "Классификация мер защиты",
+          "heading": "Защита значимых объектов",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q019-T06",
+          "title": "Перечень мероприятий",
+          "heading": "Защита значимых объектов",
+          "status": "COVERED",
+          "also": [
+            "Переходные сроки",
+            "ГосСОПКА и сроки"
+          ]
+        },
+        {
+          "id": "Q019-T07",
+          "title": "Взаимодействие с ГосСОПКА",
+          "heading": "ГосСОПКА и сроки",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q020",
+      "source": "questions/01-information-security/Q020.md",
+      "handbook": "handbook/01-information-security/Q020.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q020-T01",
+          "title": "Понятие ЭП",
+          "heading": "Какой вид подписи нужен",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q020-T02",
+          "title": "Нормативная база",
+          "heading": "Какой вид подписи нужен",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q020-T03",
+          "title": "Виды ЭП",
+          "heading": "Какой вид подписи нужен",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q020-T04",
+          "title": "Условия признания",
+          "heading": "Какой вид подписи нужен",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Для порядка проставления меток времени по № 580 требуется сверка на 01.01.2027. Замена в базе не подтверждена.",
+          "also": [
+            "Как проверить документ представителя"
+          ]
+        },
+        {
+          "id": "Q020-T05",
+          "title": "Функции удостоверяющего центра",
+          "heading": "Удостоверяющий центр и выдача сертификата",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q020-T06",
+          "title": "Аккредитация УЦ",
+          "heading": "Удостоверяющий центр и выдача сертификата",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "CR13. Точный пограничный день применения временного правила № 457-ФЗ не подтверждён.",
+          "also": [
+            "Как проверить документ представителя"
+          ]
+        },
+        {
+          "id": "Q020-T07",
+          "title": "Квалифицированный сертификат",
+          "heading": "Удостоверяющий центр и выдача сертификата",
+          "status": "COVERED",
+          "also": [
+            "Как проверить документ представителя"
+          ]
+        },
+        {
+          "id": "Q020-T08",
+          "title": "Порядок выдачи сертификата",
+          "heading": "Удостоверяющий центр и выдача сертификата",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q020-T09",
+          "title": "Средства ЭП",
+          "heading": "Как проверить документ представителя",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q021",
+      "source": "questions/01-information-security/Q021.md",
+      "handbook": "handbook/01-information-security/Q021.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q021-T01",
+          "title": "СУИБ и роль стандартов серии 27000",
+          "heading": "Система управления и стандарты",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q021-T02",
+          "title": "Цикл PDCA",
+          "heading": "Цикл PDCA",
+          "status": "COVERED",
+          "also": [
+            "Инвентаризация и оценка",
+            "Обработка и проверка"
+          ]
+        },
+        {
+          "id": "Q021-T03",
+          "title": "Инвентаризация активов",
+          "heading": "Инвентаризация и оценка",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q021-T04",
+          "title": "Оценка рисков ИБ",
+          "heading": "Инвентаризация и оценка",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q021-T05",
+          "title": "Обработка рисков ИБ",
+          "heading": "Обработка и проверка",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q022",
+      "source": "questions/02-secure-development/Q022.md",
+      "handbook": "handbook/02-secure-development/Q022.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q022-T01",
+          "title": "Состав и назначение стадий по ГОСТ Р 59793-2021",
+          "heading": "Восемь стадий создания АС",
+          "status": "COVERED",
+          "also": [
+            "Что можно изменить"
+          ]
+        },
+        {
+          "id": "Q022-T02",
+          "title": "Содержание работ на каждой стадии",
+          "heading": "Восемь стадий создания АС",
+          "status": "COVERED",
+          "also": [
+            "Как требование доходит до приёмки"
+          ]
+        },
+        {
+          "id": "Q022-T03",
+          "title": "Результаты и документы по стадиям",
+          "heading": "Восемь стадий создания АС",
+          "status": "COVERED",
+          "also": [
+            "Как требование доходит до приёмки"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q023",
+      "source": "questions/02-secure-development/Q023.md",
+      "handbook": "handbook/02-secure-development/Q023.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q023-T01",
+          "title": "Порядок и назначение этапов создания АСЗИ",
+          "heading": "Как связаны работы и документы",
+          "status": "COVERED",
+          "also": [
+            "Две задачи защиты"
+          ]
+        },
+        {
+          "id": "Q023-T02",
+          "title": "Работы по этапам",
+          "heading": "Как связаны работы и документы",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q023-T03",
+          "title": "Результаты работ",
+          "heading": "Как связаны работы и документы",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q023-T04",
+          "title": "Формируемые документы",
+          "heading": "Как связаны работы и документы",
+          "status": "COVERED",
+          "also": [
+            "Пример проверки в составе системы"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q024",
+      "source": "questions/02-secure-development/Q024.md",
+      "handbook": "handbook/02-secure-development/Q024.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q024-T01",
+          "title": "Состав и содержание процессов редакции 2024 года",
+          "heading": "Как читать стандарт",
+          "status": "COVERED",
+          "also": [
+            "Организация работ",
+            "Проект и проверка кода",
+            "Сборка и поставщики",
+            "Испытания и выпуск",
+            "Сопровождение"
+          ]
+        },
+        {
+          "id": "Q024-T02",
+          "title": "Цели процессов",
+          "heading": "Организация работ",
+          "status": "COVERED",
+          "also": [
+            "Проект и проверка кода",
+            "Сборка и поставщики",
+            "Испытания и выпуск",
+            "Сопровождение"
+          ]
+        },
+        {
+          "id": "Q024-T03",
+          "title": "Требования к реализации процессов",
+          "heading": "Как читать стандарт",
+          "status": "COVERED",
+          "also": [
+            "Организация работ",
+            "Проект и проверка кода",
+            "Сборка и поставщики",
+            "Испытания и выпуск",
+            "Сопровождение"
+          ]
+        },
+        {
+          "id": "Q024-T04",
+          "title": "Артефакты выполнения требований",
+          "heading": "Проект и проверка кода",
+          "status": "COVERED",
+          "also": [
+            "Организация работ",
+            "Сборка и поставщики",
+            "Испытания и выпуск",
+            "Сопровождение"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q025",
+      "source": "questions/02-secure-development/Q025.md",
+      "handbook": "handbook/02-secure-development/Q025.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q025-T01",
+          "title": "Классификация угроз по ГОСТ Р 58412-2019",
+          "heading": "Девять групп по процессу жизненного цикла",
+          "status": "COVERED",
+          "also": [
+            "Что классифицируют"
+          ]
+        },
+        {
+          "id": "Q025-T02",
+          "title": "Содержание классов угроз",
+          "heading": "Девять групп по процессу жизненного цикла",
+          "status": "COVERED",
+          "also": [
+            "Как отличать смежные случаи"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q026",
+      "source": "questions/02-secure-development/Q026.md",
+      "handbook": "handbook/02-secure-development/Q026.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q026-T01",
+          "title": "Модель угроз открытого кода",
+          "heading": "Что меняет открытость",
+          "status": "COVERED",
+          "also": [
+            "Почему проверяют весь путь до файла"
+          ]
+        },
+        {
+          "id": "Q026-T02",
+          "title": "Лицензионные ограничения",
+          "heading": "Что разрешает лицензия",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q026-T03",
+          "title": "Регуляторные ограничения",
+          "heading": "Когда проверяют дополнительные ограничения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q026-T04",
+          "title": "Риски компрометации репозитория",
+          "heading": "Что меняет открытость",
+          "status": "COVERED",
+          "also": [
+            "Почему проверяют весь путь до файла"
+          ]
+        },
+        {
+          "id": "Q026-T05",
+          "title": "Риски компрометации зависимостей и цепочки поставки",
+          "heading": "Почему проверяют весь путь до файла",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q027",
+      "source": "questions/02-secure-development/Q027.md",
+      "handbook": "handbook/02-secure-development/Q027.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q027-T01",
+          "title": "Назначение и функции АПМДЗ",
+          "heading": "Кто контролирует компьютер до старта ОС",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Функции АПМДЗ описаны по открытым данным. Непубличные профили и полная редакция требований № 119 не восстановлены."
+        },
+        {
+          "id": "Q027-T02",
+          "title": "Архитектура UEFI Secure Boot",
+          "heading": "Как UEFI Secure Boot допускает образ",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q027-T03",
+          "title": "Цепочка доверия до запуска ОС",
+          "heading": "Где проверяется ядро",
+          "status": "COVERED",
+          "also": [
+            "Как UEFI Secure Boot допускает образ"
+          ]
+        },
+        {
+          "id": "Q027-T04",
+          "title": "Контроль целостности загрузчика",
+          "heading": "Как UEFI Secure Boot допускает образ",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q027-T05",
+          "title": "Контроль целостности ядра",
+          "heading": "Где проверяется ядро",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q028",
+      "source": "questions/02-secure-development/Q028.md",
+      "handbook": "handbook/02-secure-development/Q028.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q028-T01",
+          "title": "Отказоустойчивая кластеризация",
+          "heading": "Где может остановиться услуга",
+          "status": "COVERED",
+          "also": [
+            "Как посчитать доступность"
+          ]
+        },
+        {
+          "id": "Q028-T02",
+          "title": "Балансировка нагрузки",
+          "heading": "Где может остановиться услуга",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q028-T03",
+          "title": "RAID и устойчивость к отказам дисков",
+          "heading": "Что выдерживает дисковый массив",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q028-T04",
+          "title": "Географическое резервирование",
+          "heading": "Резервная площадка",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q028-T05",
+          "title": "Единые точки отказа и их устранение",
+          "heading": "Где может остановиться услуга",
+          "status": "COVERED",
+          "also": [
+            "Резервная площадка",
+            "Как посчитать доступность"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q029",
+      "source": "questions/02-secure-development/Q029.md",
+      "handbook": "handbook/02-secure-development/Q029.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q029-T01",
+          "title": "Назначение BCP",
+          "heading": "Как продолжить работу и восстановить систему",
+          "status": "COVERED",
+          "also": [
+            "Как испытать планы"
+          ]
+        },
+        {
+          "id": "Q029-T02",
+          "title": "Назначение DRP",
+          "heading": "Как продолжить работу и восстановить систему",
+          "status": "COVERED",
+          "also": [
+            "Как испытать планы"
+          ]
+        },
+        {
+          "id": "Q029-T03",
+          "title": "Целевое время восстановления RTO",
+          "heading": "Две независимые цели",
+          "status": "COVERED",
+          "also": [
+            "Как испытать планы"
+          ]
+        },
+        {
+          "id": "Q029-T04",
+          "title": "Целевая точка восстановления RPO",
+          "heading": "Две независимые цели",
+          "status": "COVERED",
+          "also": [
+            "Как испытать планы"
+          ]
+        },
+        {
+          "id": "Q029-T05",
+          "title": "Стратегии резервного копирования",
+          "heading": "Какие копии понадобятся",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q029-T06",
+          "title": "Правило 3-2-1",
+          "heading": "Какие копии понадобятся",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "T09. Первоисточник правила 3-2-1 при независимой проверке недоступен. Описано как рекомендация, без вывода о нормативной обязательности."
+        },
+        {
+          "id": "Q029-T07",
+          "title": "Неизменяемые копии против шифровальщиков",
+          "heading": "Какие копии понадобятся",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q029-T08",
+          "title": "Офлайн-копии против шифровальщиков",
+          "heading": "Какие копии понадобятся",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q029-T09",
+          "title": "Испытание планов восстановления",
+          "heading": "Как испытать планы",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q030",
+      "source": "questions/02-secure-development/Q030.md",
+      "handbook": "handbook/02-secure-development/Q030.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q030-T01",
+          "title": "Моделирование угроз при проектировании ПО",
+          "heading": "От угрозы к требованию",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q030-T02",
+          "title": "Статический анализ SAST",
+          "heading": "Три разных объекта анализа",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q030-T03",
+          "title": "Динамический анализ DAST",
+          "heading": "Три разных объекта анализа",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q030-T04",
+          "title": "Композиционный анализ SCA",
+          "heading": "Три разных объекта анализа",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q030-T05",
+          "title": "Фаззинг-тестирование",
+          "heading": "Чем выделяется фаззинг",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q031",
+      "source": "questions/02-secure-development/Q031.md",
+      "handbook": "handbook/02-secure-development/Q031.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q031-T01",
+          "title": "Типы гипервизоров",
+          "heading": "Кто разделяет ресурсы",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Описаны принципы изоляции. Полные непубличные требования к оценке средств виртуализации и контейнеризации по открытому перечню не устанавливаются.",
+          "also": [
+            "Три механизма Linux"
+          ]
+        },
+        {
+          "id": "Q031-T02",
+          "title": "Угрозы нарушения изоляции гостевой системы",
+          "heading": "Что означает выход за границу",
+          "status": "COVERED",
+          "also": [
+            "Кто разделяет ресурсы"
+          ]
+        },
+        {
+          "id": "Q031-T03",
+          "title": "Угрозы нарушения изоляции контейнера",
+          "heading": "Что означает выход за границу",
+          "status": "COVERED",
+          "also": [
+            "Кто разделяет ресурсы",
+            "Три механизма Linux"
+          ]
+        },
+        {
+          "id": "Q031-T04",
+          "title": "Пространства имён Linux",
+          "heading": "Три механизма Linux",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q031-T05",
+          "title": "Контроль ресурсов через cgroups",
+          "heading": "Три механизма Linux",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q031-T06",
+          "title": "Ограничение системных вызовов через seccomp",
+          "heading": "Три механизма Linux",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q032",
+      "source": "questions/03-protection-methods/Q032.md",
+      "handbook": "handbook/03-protection-methods/Q032.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q032-T01",
+          "title": "Избыточность и принципы построения кода",
+          "heading": "Зачем нужны лишние биты",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q032-T02",
+          "title": "Алгоритм проверки на чётность",
+          "heading": "Проверка на чётность",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q032-T03",
+          "title": "Построение и декодирование кода Хэмминга",
+          "heading": "Код Хэмминга на тех же данных",
+          "status": "COVERED",
+          "also": [
+            "Обнаружить или исправить"
+          ]
+        },
+        {
+          "id": "Q032-T04",
+          "title": "Сравнение обнаружения и исправления ошибок",
+          "heading": "Обнаружить или исправить",
+          "status": "COVERED",
+          "also": [
+            "Зачем нужны лишние биты",
+            "Проверка на чётность"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q033",
+      "source": "questions/03-protection-methods/Q033.md",
+      "handbook": "handbook/03-protection-methods/Q033.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q033-T01",
+          "title": "Принцип симметричного шифрования",
+          "heading": "Что делает ключ",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q033-T02",
+          "title": "Классификация по способам преобразования",
+          "heading": "Четыре способа преобразования",
+          "status": "COVERED",
+          "also": [
+            "Другое основание деления"
+          ]
+        },
+        {
+          "id": "Q033-T03",
+          "title": "Принцип работы каждого класса",
+          "heading": "Четыре способа преобразования",
+          "status": "COVERED",
+          "also": [
+            "Почему XOR подходит для гаммы"
+          ]
+        },
+        {
+          "id": "Q033-T04",
+          "title": "Примеры шифров каждого класса",
+          "heading": "Четыре способа преобразования",
+          "status": "COVERED",
+          "also": [
+            "Почему XOR подходит для гаммы",
+            "Другое основание деления"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q034",
+      "source": "questions/03-protection-methods/Q034.md",
+      "handbook": "handbook/03-protection-methods/Q034.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q034-T01",
+          "title": "Сеть Фейстеля",
+          "heading": "Фейстель и SP-сеть",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q034-T02",
+          "title": "SP-сеть",
+          "heading": "Фейстель и SP-сеть",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q034-T03",
+          "title": "Структура и параметры Кузнечика",
+          "heading": "Три блочных шифра",
+          "status": "COVERED",
+          "also": [
+            "Фейстель и SP-сеть"
+          ]
+        },
+        {
+          "id": "Q034-T04",
+          "title": "Структура и параметры Магмы",
+          "heading": "Три блочных шифра",
+          "status": "COVERED",
+          "also": [
+            "Фейстель и SP-сеть"
+          ]
+        },
+        {
+          "id": "Q034-T05",
+          "title": "Структура и параметры AES",
+          "heading": "Три блочных шифра",
+          "status": "COVERED",
+          "also": [
+            "Фейстель и SP-сеть"
+          ]
+        },
+        {
+          "id": "Q034-T06",
+          "title": "Режимы работы блочных шифров",
+          "heading": "Режимы конфиденциальности",
+          "status": "COVERED",
+          "also": [
+            "Как защитить подлинность"
+          ]
+        },
+        {
+          "id": "Q034-T07",
+          "title": "Достоинства режимов",
+          "heading": "Режимы конфиденциальности",
+          "status": "COVERED",
+          "also": [
+            "Что даст ошибка в одном бите",
+            "Как защитить подлинность"
+          ]
+        },
+        {
+          "id": "Q034-T08",
+          "title": "Недостатки режимов",
+          "heading": "Режимы конфиденциальности",
+          "status": "COVERED",
+          "also": [
+            "Что даст ошибка в одном бите",
+            "Как защитить подлинность"
+          ]
+        },
+        {
+          "id": "Q034-T09",
+          "title": "Области применения режимов",
+          "heading": "Как защитить подлинность",
+          "status": "COVERED",
+          "also": [
+            "Режимы конфиденциальности"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q035",
+      "source": "questions/03-protection-methods/Q035.md",
+      "handbook": "handbook/03-protection-methods/Q035.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q035-T01",
+          "title": "Односторонние функции",
+          "heading": "Односторонность и хеш",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q035-T02",
+          "title": "Понятие криптографической хеш-функции",
+          "heading": "Односторонность и хеш",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q035-T03",
+          "title": "Стойкость к поиску прообраза",
+          "heading": "Три разные задачи",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q035-T04",
+          "title": "Стойкость ко второму прообразу",
+          "heading": "Три разные задачи",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q035-T05",
+          "title": "Стойкость к коллизиям",
+          "heading": "Три разные задачи",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q035-T06",
+          "title": "Структура и параметры Стрибога",
+          "heading": "Как работает Стрибог",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q035-T07",
+          "title": "Сравнение с SHA-2",
+          "heading": "Сравнение с SHA и применение",
+          "status": "COVERED",
+          "also": [
+            "Как работает Стрибог"
+          ]
+        },
+        {
+          "id": "Q035-T08",
+          "title": "Сравнение с SHA-3",
+          "heading": "Сравнение с SHA и применение",
+          "status": "COVERED",
+          "also": [
+            "Как работает Стрибог"
+          ]
+        },
+        {
+          "id": "Q035-T09",
+          "title": "Области применения хеширования",
+          "heading": "Сравнение с SHA и применение",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q036",
+      "source": "questions/03-protection-methods/Q036.md",
+      "handbook": "handbook/03-protection-methods/Q036.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q036-T01",
+          "title": "Принцип открытого и закрытого ключей",
+          "heading": "Два ключа и два способа распределения",
+          "status": "COVERED",
+          "also": [
+            "Согласование ключа в DH",
+            "Точки кривой и ECDH"
+          ]
+        },
+        {
+          "id": "Q036-T02",
+          "title": "Алгоритм RSA",
+          "heading": "RSA и транспорт секрета",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q036-T03",
+          "title": "Обмен Диффи–Хеллмана",
+          "heading": "Согласование ключа в DH",
+          "status": "COVERED",
+          "also": [
+            "Точки кривой и ECDH"
+          ]
+        },
+        {
+          "id": "Q036-T04",
+          "title": "Обмен ECDH",
+          "heading": "Точки кривой и ECDH",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q036-T05",
+          "title": "Криптография на эллиптических кривых",
+          "heading": "Точки кривой и ECDH",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q036-T06",
+          "title": "Жизненный цикл ключей",
+          "heading": "Жизненный цикл и KMS",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q036-T07",
+          "title": "Функции и архитектура KMS",
+          "heading": "Жизненный цикл и KMS",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q037",
+      "source": "questions/03-protection-methods/Q037.md",
+      "handbook": "handbook/03-protection-methods/Q037.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q037-T01",
+          "title": "Назначение и разновидности алгоритмов ЭП",
+          "heading": "Что доказывает подпись",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q037-T02",
+          "title": "Общая схема выработки и применения",
+          "heading": "Общая схема",
+          "status": "COVERED",
+          "also": [
+            "Формирование по ГОСТ",
+            "Проверка и её обоснование"
+          ]
+        },
+        {
+          "id": "Q037-T03",
+          "title": "Формирование подписи документа",
+          "heading": "Формирование по ГОСТ",
+          "status": "COVERED",
+          "also": [
+            "Общая схема",
+            "Небольшой пример"
+          ]
+        },
+        {
+          "id": "Q037-T04",
+          "title": "Проверка подписи",
+          "heading": "Проверка и её обоснование",
+          "status": "COVERED",
+          "also": [
+            "Небольшой пример"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q038",
+      "source": "questions/03-protection-methods/Q038.md",
+      "handbook": "handbook/03-protection-methods/Q038.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q038-T01",
+          "title": "Kerberos",
+          "heading": "Kerberos V5 и билет на службу",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q038-T02",
+          "title": "Протоколы Нидхема–Шрёдера",
+          "heading": "Два протокола Нидхема — Шрёдера",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q038-T03",
+          "title": "Доказательства с нулевым разглашением",
+          "heading": "Что даёт нулевое разглашение",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q038-T04",
+          "title": "Угроза повторного сообщения",
+          "heading": "Повтор и посредник",
+          "status": "COVERED",
+          "also": [
+            "Kerberos V5 и билет на службу",
+            "Два протокола Нидхема — Шрёдера"
+          ]
+        },
+        {
+          "id": "Q038-T05",
+          "title": "Угроза посредника",
+          "heading": "Повтор и посредник",
+          "status": "COVERED",
+          "also": [
+            "Два протокола Нидхема — Шрёдера"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q039",
+      "source": "questions/03-protection-methods/Q039.md",
+      "handbook": "handbook/03-protection-methods/Q039.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q039-T01",
+          "title": "Роль удостоверяющих центров в PKI",
+          "heading": "Кто связывает имя и ключ",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q039-T02",
+          "title": "Формат X.509",
+          "heading": "Как читать X.509 v3",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q039-T03",
+          "title": "Построение и проверка цепочки доверия",
+          "heading": "Цепочка доверия",
+          "status": "COVERED",
+          "also": [
+            "Как читать X.509 v3",
+            "Как узнать об отзыве"
+          ]
+        },
+        {
+          "id": "Q039-T04",
+          "title": "Проверка статуса по CRL",
+          "heading": "Как узнать об отзыве",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q039-T05",
+          "title": "Проверка статуса по OCSP",
+          "heading": "Как узнать об отзыве",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q040",
+      "source": "questions/03-protection-methods/Q040.md",
+      "handbook": "handbook/03-protection-methods/Q040.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q040-T01",
+          "title": "Идентификация",
+          "heading": "Три решения при входе",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q040-T02",
+          "title": "Аутентификация",
+          "heading": "Три решения при входе",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q040-T03",
+          "title": "Авторизация",
+          "heading": "Три решения при входе",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q040-T04",
+          "title": "Классификация методов",
+          "heading": "Факторы, средства и направление проверки",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "CR26. Текст ИАФ.3 и таблица удалённого доступа расходятся для части непривилегированных пользователей. Универсальный приоритет не определён.",
+          "also": [
+            "Ограничения проверки"
+          ]
+        },
+        {
+          "id": "Q040-T05",
+          "title": "Достоинства методов",
+          "heading": "Факторы, средства и направление проверки",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q040-T06",
+          "title": "Недостатки методов",
+          "heading": "Факторы, средства и направление проверки",
+          "status": "COVERED",
+          "also": [
+            "Как защищают пароль",
+            "Ограничения проверки"
+          ]
+        },
+        {
+          "id": "Q040-T07",
+          "title": "Технические устройства",
+          "heading": "Факторы, средства и направление проверки",
+          "status": "COVERED",
+          "also": [
+            "Ограничения проверки"
+          ]
+        },
+        {
+          "id": "Q040-T08",
+          "title": "Угрозы парольной защите",
+          "heading": "Как защищают пароль",
+          "status": "COVERED",
+          "also": [
+            "Факторы, средства и направление проверки"
+          ]
+        },
+        {
+          "id": "Q040-T09",
+          "title": "Способы усиления парольной защиты",
+          "heading": "Как защищают пароль",
+          "status": "COVERED",
+          "also": [
+            "Факторы, средства и направление проверки"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q041",
+      "source": "questions/03-protection-methods/Q041.md",
+      "handbook": "handbook/03-protection-methods/Q041.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q041-T01",
+          "title": "Функциональные возможности СЗИ от НСД",
+          "heading": "Как исполняют правило доступа",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q041-T02",
+          "title": "Области применения",
+          "heading": "Где нужен контроль",
+          "status": "COVERED",
+          "also": [
+            "Что именно классифицируют"
+          ]
+        },
+        {
+          "id": "Q041-T03",
+          "title": "Классы защищённости по требованиям ФСТЭК",
+          "heading": "Что именно классифицируют",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Предел открытых профилей. Класс конкретной поставки требует актуальной реестровой записи, формуляра и условий эксплуатации."
+        }
+      ]
+    },
+    {
+      "question_id": "Q042",
+      "source": "questions/03-protection-methods/Q042.md",
+      "handbook": "handbook/03-protection-methods/Q042.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q042-T01",
+          "title": "Классификация экранов",
+          "heading": "Каким способом экран принимает решение",
+          "status": "COVERED",
+          "also": [
+            "Тип, класс и профиль ФСТЭК"
+          ]
+        },
+        {
+          "id": "Q042-T02",
+          "title": "Функциональные возможности",
+          "heading": "Каким способом экран принимает решение",
+          "status": "COVERED",
+          "also": [
+            "Где проходит граница"
+          ]
+        },
+        {
+          "id": "Q042-T03",
+          "title": "Схемы применения",
+          "heading": "Где проходит граница",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q042-T04",
+          "title": "Классы защищённости",
+          "heading": "Тип, класс и профиль ФСТЭК",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q042-T05",
+          "title": "Профили защиты",
+          "heading": "Тип, класс и профиль ФСТЭК",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Выводы по приказам № 9 и № 44 ограничены открытыми профилями и выпиской. Детали профилей 1–3 не реконструированы."
+        }
+      ]
+    },
+    {
+      "question_id": "Q043",
+      "source": "questions/03-protection-methods/Q043.md",
+      "handbook": "handbook/03-protection-methods/Q043.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q043-T01",
+          "title": "Классификация IDS",
+          "heading": "По каким признакам делят СОВ",
+          "status": "COVERED",
+          "also": [
+            "Классы и примеры"
+          ]
+        },
+        {
+          "id": "Q043-T02",
+          "title": "Функции IDS",
+          "heading": "От наблюдения до вывода",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q043-T03",
+          "title": "Классы защищённости",
+          "heading": "Классы и примеры",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Публичная часть требований № 638 и открытые профили. Содержание закрытых изменений не установлено."
+        },
+        {
+          "id": "Q043-T04",
+          "title": "Примеры средств",
+          "heading": "Классы и примеры",
+          "status": "COVERED",
+          "also": [
+            "По каким признакам делят СОВ"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q044",
+      "source": "questions/03-protection-methods/Q044.md",
+      "handbook": "handbook/03-protection-methods/Q044.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q044-T01",
+          "title": "Классификация САВЗ",
+          "heading": "Как антивирус проверяет вложение",
+          "status": "COVERED",
+          "also": [
+            "Тип и класс по ФСТЭК"
+          ]
+        },
+        {
+          "id": "Q044-T02",
+          "title": "Функциональные возможности",
+          "heading": "Как антивирус проверяет вложение",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q044-T03",
+          "title": "Классы защищённости",
+          "heading": "Тип и класс по ФСТЭК",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Полный текст изменений № 39 и профили классов 1–3 не восстановлены по открытым описаниям."
+        },
+        {
+          "id": "Q044-T04",
+          "title": "Примеры средств",
+          "heading": "Что подтверждают примеры",
+          "status": "COVERED",
+          "also": [
+            "Тип и класс по ФСТЭК"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q045",
+      "source": "questions/03-protection-methods/Q045.md",
+      "handbook": "handbook/03-protection-methods/Q045.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q045-T01",
+          "title": "Принципы работы СКЗИ",
+          "heading": "Что именно защищаем",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q045-T02",
+          "title": "Общая схема применения",
+          "heading": "От отправителя к получателю",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q045-T03",
+          "title": "Особенности применения",
+          "heading": "Как выбрать и применять средство",
+          "status": "COVERED",
+          "also": [
+            "От отправителя к получателю"
+          ]
+        },
+        {
+          "id": "Q045-T04",
+          "title": "Лицензирование деятельности в области КЗИ",
+          "heading": "Кто и что подтверждает",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q045-T05",
+          "title": "Сертификация СКЗИ",
+          "heading": "Кто и что подтверждает",
+          "status": "COVERED",
+          "also": [
+            "Как выбрать и применять средство"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q046",
+      "source": "questions/03-protection-methods/Q046.md",
+      "handbook": "handbook/03-protection-methods/Q046.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q046-T01",
+          "title": "SQL-инъекции как риск для СУБД",
+          "heading": "Заявка попадает в базу",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q046-T02",
+          "title": "Межсайтовый скриптинг XSS",
+          "heading": "Браузер показывает название",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q046-T03",
+          "title": "Межсайтовая подделка запроса CSRF",
+          "heading": "Кто отправил запрос",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q046-T04",
+          "title": "Серверная подделка запроса SSRF",
+          "heading": "Кто отправил запрос",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q046-T05",
+          "title": "Ошибки контекстного экранирования",
+          "heading": "Браузер показывает название",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q046-T06",
+          "title": "Небезопасная десериализация",
+          "heading": "Импорт и проверка защиты",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q046-T07",
+          "title": "Инженерные меры предотвращения и контроля",
+          "heading": "Импорт и проверка защиты",
+          "status": "COVERED",
+          "also": [
+            "Заявка попадает в базу",
+            "Браузер показывает название",
+            "Кто отправил запрос"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q047",
+      "source": "questions/03-protection-methods/Q047.md",
+      "handbook": "handbook/03-protection-methods/Q047.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q047-T01",
+          "title": "Классификация вредоносного ПО для Windows и Linux",
+          "heading": "Как характеризовать вредоносное ПО",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q047-T02",
+          "title": "Векторы внедрения",
+          "heading": "Как характеризовать вредоносное ПО",
+          "status": "COVERED",
+          "also": [
+            "Что искать в журналах"
+          ]
+        },
+        {
+          "id": "Q047-T03",
+          "title": "Механизмы закрепления как объект обнаружения в обеих ОС",
+          "heading": "Что искать в журналах",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q047-T04",
+          "title": "Криптовымогатели",
+          "heading": "Что искать в журналах",
+          "status": "COVERED",
+          "also": [
+            "Как характеризовать вредоносное ПО"
+          ]
+        },
+        {
+          "id": "Q047-T05",
+          "title": "Сигнатурное обнаружение",
+          "heading": "От признака до решения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q047-T06",
+          "title": "Эвристическое обнаружение",
+          "heading": "От признака до решения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q047-T07",
+          "title": "Поведенческое обнаружение",
+          "heading": "От признака до решения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q047-T08",
+          "title": "Назначение EDR",
+          "heading": "От признака до решения",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q047-T09",
+          "title": "Назначение XDR",
+          "heading": "От признака до решения",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q048",
+      "source": "questions/03-protection-methods/Q048.md",
+      "handbook": "handbook/03-protection-methods/Q048.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q048-T01",
+          "title": "Организация SOC и роли участников",
+          "heading": "Люди и средства в центре мониторинга",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q048-T02",
+          "title": "Жизненный цикл инцидента",
+          "heading": "Как развивается расследование",
+          "status": "COVERED",
+          "also": [
+            "Когда можно вернуть услугу"
+          ]
+        },
+        {
+          "id": "Q048-T03",
+          "title": "Матрицы тактик и техник MITRE ATT&CK",
+          "heading": "Как развивается расследование",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q048-T04",
+          "title": "Локализация инцидента",
+          "heading": "Когда можно вернуть услугу",
+          "status": "COVERED",
+          "also": [
+            "Люди и средства в центре мониторинга"
+          ]
+        },
+        {
+          "id": "Q048-T05",
+          "title": "Ликвидация последствий",
+          "heading": "Когда можно вернуть услугу",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q048-T06",
+          "title": "Восстановление АС после инцидента",
+          "heading": "Когда можно вернуть услугу",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q049",
+      "source": "questions/04-information-leakage/Q049.md",
+      "handbook": "handbook/04-information-leakage/Q049.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q049-T01",
+          "title": "Понятие ТКУИ",
+          "heading": "Как возникает путь утечки",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q049-T02",
+          "title": "Причины образования",
+          "heading": "Как возникает путь утечки",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q049-T03",
+          "title": "Условия образования",
+          "heading": "Три условия и основания классификации",
+          "status": "COVERED",
+          "also": [
+            "Как оценить качество передачи"
+          ]
+        },
+        {
+          "id": "Q049-T04",
+          "title": "Классификация каналов",
+          "heading": "Три условия и основания классификации",
+          "status": "COVERED",
+          "also": [
+            "Как возникает путь утечки"
+          ]
+        },
+        {
+          "id": "Q049-T05",
+          "title": "Основные характеристики",
+          "heading": "Как оценить качество передачи",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q050",
+      "source": "questions/04-information-leakage/Q050.md",
+      "handbook": "handbook/04-information-leakage/Q050.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q050-T01",
+          "title": "Акустический канал",
+          "heading": "Два пути одной речи",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q050-T02",
+          "title": "Виброакустический канал",
+          "heading": "Два пути одной речи",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q050-T03",
+          "title": "Оценка защищённости акустического канала",
+          "heading": "Как проводят инструментальную оценку",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Открытая модель поясняет ход оценки. Численные пределы и применимость служебной методики от 08.11.2001 не установлены.",
+          "also": [
+            "Что означает коэффициент разборчивости",
+            "Как ослабить передачу"
+          ]
+        },
+        {
+          "id": "Q050-T04",
+          "title": "Оценка защищённости виброакустического канала",
+          "heading": "Как проводят инструментальную оценку",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Для оценки объекта необходимы утверждённая программа и доступная исполнителю методика.",
+          "also": [
+            "Что означает коэффициент разборчивости",
+            "Как ослабить передачу"
+          ]
+        },
+        {
+          "id": "Q050-T05",
+          "title": "Понятие разборчивости речи",
+          "heading": "Что означает коэффициент разборчивости",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q050-T06",
+          "title": "Коэффициент разборчивости",
+          "heading": "Что означает коэффициент разборчивости",
+          "status": "COVERED",
+          "also": [
+            "Как проводят инструментальную оценку"
+          ]
+        },
+        {
+          "id": "Q050-T07",
+          "title": "Меры против акустической утечки",
+          "heading": "Как ослабить передачу",
+          "status": "COVERED",
+          "also": [
+            "Два пути одной речи"
+          ]
+        },
+        {
+          "id": "Q050-T08",
+          "title": "Меры против виброакустической утечки",
+          "heading": "Как ослабить передачу",
+          "status": "COVERED",
+          "also": [
+            "Два пути одной речи"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q051",
+      "source": "questions/04-information-leakage/Q051.md",
+      "handbook": "handbook/04-information-leakage/Q051.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q051-T01",
+          "title": "Образование акустоэлектрического канала",
+          "heading": "От звука к напряжению",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q051-T02",
+          "title": "Методика оценки защищённости ВТСС",
+          "heading": "Как оценить отклик",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "F03. Подтверждена общая открытая последовательность. Специальная методика контроля ВТСС и её критерии не восстановлены."
+        },
+        {
+          "id": "Q051-T03",
+          "title": "Противодействие утечке по данному каналу",
+          "heading": "Где разорвать путь",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q052",
+      "source": "questions/04-information-leakage/Q052.md",
+      "handbook": "handbook/04-information-leakage/Q052.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q052-T01",
+          "title": "Виды закладных устройств",
+          "heading": "Что отличает закладное устройство",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q052-T02",
+          "title": "Особенности применения как признаки угрозы",
+          "heading": "Что отличает закладное устройство",
+          "status": "COVERED",
+          "also": [
+            "Как проверяют подозрение"
+          ]
+        },
+        {
+          "id": "Q052-T03",
+          "title": "Подходы к выявлению",
+          "heading": "Как проверяют подозрение",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q053",
+      "source": "questions/04-information-leakage/Q053.md",
+      "handbook": "handbook/04-information-leakage/Q053.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q053-T01",
+          "title": "Понятие ПЭМИ средств обработки, хранения и передачи",
+          "heading": "Почему работа устройства создаёт поле",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q053-T02",
+          "title": "Причины возникновения",
+          "heading": "Почему работа устройства создаёт поле",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q053-T03",
+          "title": "Связь ПЭМИ с зоной R2",
+          "heading": "Зона 2 и границы доступа",
+          "status": "COVERED",
+          "also": [
+            "Защита и проверка эффекта"
+          ]
+        },
+        {
+          "id": "Q053-T04",
+          "title": "Оценка защищённости ОТСС",
+          "heading": "Зона 2 и границы доступа",
+          "status": "COVERED",
+          "also": [
+            "Защита и проверка эффекта"
+          ]
+        },
+        {
+          "id": "Q053-T05",
+          "title": "Противодействие утечке через ПЭМИ",
+          "heading": "Защита и проверка эффекта",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q054",
+      "source": "questions/04-information-leakage/Q054.md",
+      "handbook": "handbook/04-information-leakage/Q054.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q054-T01",
+          "title": "Понятие наводки",
+          "heading": "Откуда берётся сигнал в чужой цепи",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q054-T02",
+          "title": "Причины наводок",
+          "heading": "Откуда берётся сигнал в чужой цепи",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q054-T03",
+          "title": "Случайные антенны",
+          "heading": "Случайная антенна и зона 1",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q054-T04",
+          "title": "Классификация случайных антенн",
+          "heading": "Случайная антенна и зона 1",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q054-T05",
+          "title": "Связь наводок с зоной R1",
+          "heading": "Случайная антенна и зона 1",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "Соответствие r1 и r1′ моделям оговорено в тексте. Единая кафедральная трактовка обозначений не установлена."
+        },
+        {
+          "id": "Q054-T06",
+          "title": "Противодействие утечке через наводки",
+          "heading": "Как уменьшить связь",
+          "status": "COVERED",
+          "also": [
+            "Откуда берётся сигнал в чужой цепи"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q055",
+      "source": "questions/04-information-leakage/Q055.md",
+      "handbook": "handbook/04-information-leakage/Q055.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q055-T01",
+          "title": "Каналы утечки видовой информации",
+          "heading": "Что можно различить на изображении",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q055-T02",
+          "title": "Средства визуально-оптического наблюдения",
+          "heading": "Что можно различить на изображении",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q055-T03",
+          "title": "Угрозы скрытого телевизионного наблюдения",
+          "heading": "Почему скрытое наблюдение опасно",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q055-T04",
+          "title": "Типы маскирующих элементов как признаки риска",
+          "heading": "Почему скрытое наблюдение опасно",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q055-T05",
+          "title": "Возможности наблюдения при низкой освещённости",
+          "heading": "Почему скрытое наблюдение опасно",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q055-T06",
+          "title": "Подходы к противодействию",
+          "heading": "Как закрыть обзор",
+          "status": "COVERED",
+          "also": [
+            "Что можно различить на изображении"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q056",
+      "source": "questions/04-information-leakage/Q056.md",
+      "handbook": "handbook/04-information-leakage/Q056.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q056-T01",
+          "title": "Виды аппаратных клавиатурных закладок",
+          "heading": "Между нажатием и текстом",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q056-T02",
+          "title": "Функциональные возможности",
+          "heading": "Между нажатием и текстом",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q056-T03",
+          "title": "Меры противодействия",
+          "heading": "Почему нужны разные меры",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q057",
+      "source": "questions/04-information-leakage/Q057.md",
+      "handbook": "handbook/04-information-leakage/Q057.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q057-T01",
+          "title": "Назначение аттестации помещений",
+          "heading": "Что подтверждает аттестация",
+          "status": "COVERED",
+          "also": [
+            "От паспорта до аттестата"
+          ]
+        },
+        {
+          "id": "Q057-T02",
+          "title": "Состав комплексной проверки",
+          "heading": "От паспорта до аттестата",
+          "status": "COVERED",
+          "also": [
+            "Как проверить эффективность"
+          ]
+        },
+        {
+          "id": "Q057-T03",
+          "title": "Порядок комплексной проверки",
+          "heading": "От паспорта до аттестата",
+          "status": "COVERED",
+          "also": [
+            "Как проверить эффективность"
+          ]
+        },
+        {
+          "id": "Q057-T04",
+          "title": "Технический контроль эффективности мер",
+          "heading": "Как проверить эффективность",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "CR81. Для помещения без ИС остаётся вопрос применения пп. 31(1)–31(2) Порядка № 77 при последующем контроле. Служебные нормы не воспроизводятся.",
+          "also": [
+            "От паспорта до аттестата"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q058",
+      "source": "questions/04-information-leakage/Q058.md",
+      "handbook": "handbook/04-information-leakage/Q058.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q058-T01",
+          "title": "Характеристики комплексной защиты",
+          "heading": "Почему важен весь путь информации",
+          "status": "COVERED",
+          "also": [
+            "Принципы на примере выдачи выписки"
+          ]
+        },
+        {
+          "id": "Q058-T02",
+          "title": "Принципы построения",
+          "heading": "Принципы на примере выдачи выписки",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q058-T03",
+          "title": "Стратегии защиты",
+          "heading": "Три стратегии",
+          "status": "COVERED",
+          "also": [
+            "Как различаются решения на семи этапах"
+          ]
+        },
+        {
+          "id": "Q058-T04",
+          "title": "Различия стратегий по этапам",
+          "heading": "Как различаются решения на семи этапах",
+          "status": "COVERED",
+          "also": [
+            "Три стратегии"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q059",
+      "source": "questions/04-information-leakage/Q059.md",
+      "handbook": "handbook/04-information-leakage/Q059.md",
+      "status": "COVERED_WITH_KNOWN_LIMITATION",
+      "subtopics": [
+        {
+          "id": "Q059-T01",
+          "title": "Назначение системы физической защиты",
+          "heading": "Назначение и функции физической защиты",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q059-T02",
+          "title": "Типовые задачи СФЗ",
+          "heading": "Назначение и функции физической защиты",
+          "status": "COVERED",
+          "also": [
+            "Как подсистемы работают вместе"
+          ]
+        },
+        {
+          "id": "Q059-T03",
+          "title": "Подсистемы СФЗ",
+          "heading": "Как подсистемы работают вместе",
+          "status": "COVERED",
+          "also": [
+            "Назначение и функции физической защиты"
+          ]
+        },
+        {
+          "id": "Q059-T04",
+          "title": "Взаимодействие подсистем",
+          "heading": "Как подсистемы работают вместе",
+          "status": "COVERED",
+          "also": [
+            "Управление и схема подключения"
+          ]
+        },
+        {
+          "id": "Q059-T05",
+          "title": "Технологии идентификации в СКУД",
+          "heading": "Что предъявляют и что проверяют",
+          "status": "COVERED",
+          "also": [
+            "Как подсистемы работают вместе",
+            "Ошибки и условия биометрической проверки"
+          ]
+        },
+        {
+          "id": "Q059-T06",
+          "title": "Типы идентификаторов",
+          "heading": "Что предъявляют и что проверяют",
+          "status": "COVERED",
+          "also": [
+            "Переход от proximity-карт к смарт-картам"
+          ]
+        },
+        {
+          "id": "Q059-T07",
+          "title": "Технические параметры идентификаторов",
+          "heading": "Что предъявляют и что проверяют",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "F06. Паспортный пример PERCo-IR19 относится только к названным режимам и не подтверждён независимо. CR88. Расхождение IR29 и IRS29 требует уточнения.",
+          "also": [
+            "Ошибки и условия биометрической проверки"
+          ]
+        },
+        {
+          "id": "Q059-T08",
+          "title": "Конфигурация подключения",
+          "heading": "Управление и схема подключения",
+          "status": "COVERED_WITH_KNOWN_LIMITATION",
+          "limitation": "CR86. Точка 64 входит в обе формулировки границ ёмкости. Для проекта уточняют исполнение и совместимость.",
+          "also": [
+            "Переход от proximity-карт к смарт-картам",
+            "Как подсистемы работают вместе"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q060",
+      "source": "questions/05-network-security/Q060.md",
+      "handbook": "handbook/05-network-security/Q060.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q060-T01",
+          "title": "Принцип работы ARP",
+          "heading": "ARP находит следующий узел",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T02",
+          "title": "Область применения ARP",
+          "heading": "ARP находит следующий узел",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T03",
+          "title": "Защищённость ARP",
+          "heading": "ARP находит следующий узел",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T04",
+          "title": "Принцип работы ICMP",
+          "heading": "ICMP сообщает о проблемах",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T05",
+          "title": "Область применения ICMP",
+          "heading": "ICMP сообщает о проблемах",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T06",
+          "title": "Защищённость ICMP",
+          "heading": "ICMP сообщает о проблемах",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T07",
+          "title": "Принцип работы DHCP",
+          "heading": "DHCP выдаёт настройки",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T08",
+          "title": "Область применения DHCP",
+          "heading": "DHCP выдаёт настройки",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T09",
+          "title": "Защищённость DHCP",
+          "heading": "DHCP выдаёт настройки",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T10",
+          "title": "Принцип работы UDP",
+          "heading": "UDP сохраняет границы сообщений",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T11",
+          "title": "Область применения UDP",
+          "heading": "UDP сохраняет границы сообщений",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T12",
+          "title": "Защищённость UDP",
+          "heading": "UDP сохраняет границы сообщений",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T13",
+          "title": "Принцип работы TCP",
+          "heading": "TCP доставляет упорядоченный поток байтов",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T14",
+          "title": "Область применения TCP",
+          "heading": "TCP доставляет упорядоченный поток байтов",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q060-T15",
+          "title": "Защищённость TCP",
+          "heading": "TCP доставляет упорядоченный поток байтов",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q061",
+      "source": "questions/05-network-security/Q061.md",
+      "handbook": "handbook/05-network-security/Q061.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q061-T01",
+          "title": "Цель NAT",
+          "heading": "Зачем менять адрес и порт",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q061-T02",
+          "title": "Принцип трансляции",
+          "heading": "Зачем менять адрес и порт",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q061-T03",
+          "title": "Технологии и типы механизмов",
+          "heading": "Какие механизмы различают",
+          "status": "COVERED",
+          "also": [
+            "Зачем менять адрес и порт"
+          ]
+        },
+        {
+          "id": "Q061-T04",
+          "title": "Преимущества",
+          "heading": "Выигрыш и цена",
+          "status": "COVERED",
+          "also": [
+            "Зачем менять адрес и порт"
+          ]
+        },
+        {
+          "id": "Q061-T05",
+          "title": "Недостатки",
+          "heading": "Выигрыш и цена",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q061-T06",
+          "title": "Роль NAT в обеспечении ИБ",
+          "heading": "Выигрыш и цена",
+          "status": "COVERED",
+          "also": [
+            "Какие механизмы различают"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "Q062",
+      "source": "questions/05-network-security/Q062.md",
+      "handbook": "handbook/05-network-security/Q062.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q062-T01",
+          "title": "Физическая сегментация",
+          "heading": "Где проходит граница сегмента",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q062-T02",
+          "title": "Логическая сегментация",
+          "heading": "Где проходит граница сегмента",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q062-T03",
+          "title": "Статическая маршрутизация",
+          "heading": "Как появляется маршрут",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q062-T04",
+          "title": "Динамическая маршрутизация",
+          "heading": "Как появляется маршрут",
+          "status": "COVERED",
+          "also": [
+            "OSPF строит дерево кратчайших путей",
+            "BGP выбирает по политике"
+          ]
+        },
+        {
+          "id": "Q062-T05",
+          "title": "Принцип OSPF",
+          "heading": "OSPF строит дерево кратчайших путей",
+          "status": "COVERED",
+          "also": [
+            "Как появляется маршрут"
+          ]
+        },
+        {
+          "id": "Q062-T06",
+          "title": "Принцип BGP",
+          "heading": "BGP выбирает по политике",
+          "status": "COVERED",
+          "also": [
+            "Как появляется маршрут"
+          ]
+        },
+        {
+          "id": "Q062-T07",
+          "title": "Защищённость OSPF",
+          "heading": "OSPF строит дерево кратчайших путей",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q062-T08",
+          "title": "Защищённость BGP",
+          "heading": "BGP выбирает по политике",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q062-T09",
+          "title": "Угрозы маршрутизации с использованием OSPF",
+          "heading": "OSPF строит дерево кратчайших путей",
+          "status": "COVERED",
+          "also": [
+            "Как появляется маршрут"
+          ]
+        },
+        {
+          "id": "Q062-T10",
+          "title": "Угрозы маршрутизации с использованием BGP",
+          "heading": "BGP выбирает по политике",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q063",
+      "source": "questions/05-network-security/Q063.md",
+      "handbook": "handbook/05-network-security/Q063.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q063-T01",
+          "title": "MAC-адресация",
+          "heading": "Адрес кадра и адрес пакета",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q063-T02",
+          "title": "Адресация IPv4",
+          "heading": "Маска и частные сети",
+          "status": "COVERED",
+          "also": [
+            "Адрес кадра и адрес пакета"
+          ]
+        },
+        {
+          "id": "Q063-T03",
+          "title": "Адресация IPv6",
+          "heading": "Адрес кадра и адрес пакета",
+          "status": "COVERED",
+          "also": [
+            "Маска и частные сети"
+          ]
+        },
+        {
+          "id": "Q063-T04",
+          "title": "Частные подсети",
+          "heading": "Маска и частные сети",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q063-T05",
+          "title": "Организация и понятия DNS",
+          "heading": "Кто отвечает за имя в DNS",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q063-T06",
+          "title": "Типы ресурсных записей",
+          "heading": "Кто отвечает за имя в DNS",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q063-T07",
+          "title": "Типы DNS-серверов",
+          "heading": "Кто отвечает за имя в DNS",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q063-T08",
+          "title": "Виды запросов",
+          "heading": "Кто отвечает за имя в DNS",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q063-T09",
+          "title": "Транспорт DNS",
+          "heading": "Как доставляется запрос",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q064",
+      "source": "questions/05-network-security/Q064.md",
+      "handbook": "handbook/05-network-security/Q064.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q064-T01",
+          "title": "Объёмные атаки",
+          "heading": "Что мешает обслужить пользователя",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q064-T02",
+          "title": "Протокольные атаки",
+          "heading": "Что мешает обслужить пользователя",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q064-T03",
+          "title": "Прикладные атаки",
+          "heading": "Что мешает обслужить пользователя",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q064-T04",
+          "title": "Усиление трафика",
+          "heading": "Отражение и усиление",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q064-T05",
+          "title": "Архитектура фильтрации",
+          "heading": "Где фильтровать",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q065",
+      "source": "questions/05-network-security/Q065.md",
+      "handbook": "handbook/05-network-security/Q065.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q065-T01",
+          "title": "Пакетные фильтры",
+          "heading": "Какие данные видит экран",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q065-T02",
+          "title": "Межсетевые экраны с контролем состояния",
+          "heading": "Какие данные видит экран",
+          "status": "COVERED",
+          "also": [
+            "Как опубликовать расписание"
+          ]
+        },
+        {
+          "id": "Q065-T03",
+          "title": "Шлюзы прикладного уровня",
+          "heading": "Какие данные видит экран",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q065-T04",
+          "title": "NGFW",
+          "heading": "Какие данные видит экран",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q065-T05",
+          "title": "WAF",
+          "heading": "Какие данные видит экран",
+          "status": "COVERED",
+          "also": [
+            "Как опубликовать расписание"
+          ]
+        },
+        {
+          "id": "Q065-T06",
+          "title": "Типовые топологии периметра",
+          "heading": "Как опубликовать расписание",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q065-T07",
+          "title": "Демилитаризованная зона",
+          "heading": "Как опубликовать расписание",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q066",
+      "source": "questions/05-network-security/Q066.md",
+      "handbook": "handbook/05-network-security/Q066.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q066-T01",
+          "title": "Протоколы туннелирования",
+          "heading": "Что переносит туннель",
+          "status": "COVERED",
+          "also": [
+            "Как IPsec защищает данные"
+          ]
+        },
+        {
+          "id": "Q066-T02",
+          "title": "Задачи туннелирования",
+          "heading": "Что переносит туннель",
+          "status": "COVERED",
+          "also": [
+            "Когда выбрать туннель или посредника"
+          ]
+        },
+        {
+          "id": "Q066-T03",
+          "title": "Безопасность туннеля",
+          "heading": "Как IPsec защищает данные",
+          "status": "COVERED",
+          "also": [
+            "Что переносит туннель"
+          ]
+        },
+        {
+          "id": "Q066-T04",
+          "title": "Подходы к организации туннелей",
+          "heading": "Что переносит туннель",
+          "status": "COVERED",
+          "also": [
+            "Когда выбрать туннель или посредника"
+          ]
+        },
+        {
+          "id": "Q066-T05",
+          "title": "Целесообразность туннелирования",
+          "heading": "Когда выбрать туннель или посредника",
+          "status": "COVERED",
+          "also": [
+            "Как IPsec защищает данные",
+            "Что переносит туннель"
+          ]
+        },
+        {
+          "id": "Q066-T06",
+          "title": "Принцип проксирования",
+          "heading": "Когда выбрать туннель или посредника",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q066-T07",
+          "title": "Типы прокси-серверов",
+          "heading": "Когда выбрать туннель или посредника",
+          "status": "COVERED"
+        },
+        {
+          "id": "Q066-T08",
+          "title": "Задачи прокси-серверов",
+          "heading": "Когда выбрать туннель или посредника",
+          "status": "COVERED"
+        }
+      ]
+    },
+    {
+      "question_id": "Q067",
+      "source": "questions/05-network-security/Q067.md",
+      "handbook": "handbook/05-network-security/Q067.md",
+      "status": "COVERED",
+      "subtopics": [
+        {
+          "id": "Q067-T01",
+          "title": "Принципы построения эшелонированной защиты",
+          "heading": "От функции к рубежам",
+          "status": "COVERED",
+          "also": [
+            "Чем обеспечивают защиту",
+            "Где проходят разрешённые связи"
+          ]
+        },
+        {
+          "id": "Q067-T02",
+          "title": "Сочетание защитных подходов по уровням",
+          "heading": "Где проходят разрешённые связи",
+          "status": "COVERED",
+          "also": [
+            "От функции к рубежам",
+            "Чем обеспечивают защиту"
+          ]
+        },
+        {
+          "id": "Q067-T03",
+          "title": "Технические решения на рубежах",
+          "heading": "Чем обеспечивают защиту",
+          "status": "COVERED",
+          "also": [
+            "Где проходят разрешённые связи"
+          ]
+        }
+      ]
+    }
+  ]
+}
